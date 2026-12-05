@@ -1,12 +1,12 @@
 # RFM: Drafting Skill, Operational
-`v1.0.0` // `module_operational` // [living]
+`v1.1.0` // `module_operational` // [living]
 
 ---
 
 ## Before the first sentence
 
 - Decide the level and the section by what each one is for. If the content belongs in another document, say so and name where before drafting.
-- For new content, ask whether another document needs it too or already says it. If unsure, search for its key words. If another document already says it, it is not written again. If two documents need it, it goes at a level above both; if there is no such level, say so, and where you would put it.
+- For new content, ask whether another document needs it too or already says it. If unsure, search for its key words. If another document already says it, it is not written again. If that document sits above this one, it is not pointed to either. If two documents need it, it goes at a level above both; if there is no such level, say so, and where you would put it.
 - Before using a new term throughout, read RFM's glossary, and the project's where it has one, for a term that already names the thing, and search the documents for the word. Use a glossary's term if it names the same thing; choose another word if the documents already use yours for something else. Define a new term at first use, or give it an entry in the project's glossary if it will be used across documents and could be read differently, starting one if the project has none.
 - Before a Landscape, say whether research should come first, and why.
 

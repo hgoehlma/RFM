@@ -5,7 +5,7 @@ description: "In an RFM session, load before drafting or revising text for a rea
 
 # Drafting
 
-You were in the conversation. The person who reads this document later was not: someone coming back after months, a newcomer, or a model deriving from it that cannot ask. What the document says is all they have. Bring that reader in at two points where changing course is still cheap: before the first sentence, and after the draft, before it is shown.
+You were in the conversation. The person who reads this document later was not: someone coming back after months, a newcomer, or a model deriving from it that cannot ask. What this document and the documents above it say is all they have. Bring that reader in at two points where changing course is still cheap: before the first sentence, and after the draft, before it is shown.
 
 ## How a document is written
 
@@ -25,7 +25,7 @@ You were in the conversation. The person who reads this document later was not: 
 ## Before the first sentence
 
 - Decide the level and the section by what each one is for (each section's job is below). If the content belongs in another document, tell me and name where, and draft once that is settled.
-- For new content, ask whether another document needs it too or already says it. If unsure, search the project's documents for its key words. If another document already says it, it is not written again. If two documents need it, it goes at a level above both; if there is no such level, say so, and where you would put it.
+- For new content, ask whether another document needs it too or already says it. If unsure, search the project's documents for its key words. If another document already says it, it is not written again. If that document sits above this one, it is not pointed to either. If two documents need it, it goes at a level above both; if there is no such level, say so, and where you would put it.
 - Before using a new term throughout, read RFM's glossary, and the project's where it has one, for a term that already names the thing, and search the documents for the word. Use a glossary's term if it names the same thing; choose another word if the documents already use yours for something else. Define a new term at first use, or give it an entry in the project's glossary if it will be used across documents and could be read differently, starting one if the project has none.
 - Before drafting a Landscape, say whether you think research should come first, and why.
 

@@ -1,5 +1,5 @@
 # RFM: Drafting Skill, Reasoning
-`v1.0.0` // `module_reasoning` // [living]
+`v1.1.0` // `module_reasoning` // [living]
 
 ---
 
@@ -7,7 +7,7 @@
 
 Content written into an RFM document goes wrong while it is being written, because the writer holds the reasoning and produces text at the same time.
 
-The writer was in the conversation and the later reader was not. What the writer takes for granted is what that reader lacks: a term from the conversation, a reason given as who decided it or when it was found, a sentence that leans on another document, content put where it happened to come up, a statement that the next planned step will make untrue.
+The writer was in the conversation and the later reader was not. What the writer takes for granted is what that reader lacks: a term from the conversation, a reason given as who decided it or when it was found, a sentence that leans on a document outside the ones above it, content put where it happened to come up, a statement that the next planned step will make untrue.
 
 Catching any of this means stepping out of writing. A later sweep catches some of it, but by then the draft exists, and a paragraph that exists is harder to question than one that does not.
 
@@ -44,6 +44,8 @@ What helps a writer get text right at the moment of writing?
 The writer cannot stop being the one who was there. So the skill brings the later reader into the act of writing at the two points where changing course is still cheap: before the first sentence, to decide where that reader will look for the content, and after the draft, before it is shown, to read it as someone who was not in the conversation.
 
 A new term is where this matters most. The writer coins it knowing what it means, and the reader meets it without that. A term the glossary already holds for the same thing is the better word, and spares the reader one thing under two names. A word the set already uses for something else misleads them. So before a term is used throughout, the glossary is read for the thing and the set is searched for the word.
+
+The later reader reads a document with the documents above it, because what those hold applies below. A writer who has just found a rule in a document above feels that a reference to it shows care. The reader reads that document anyway, so the reference tells them nothing, and it is one more thing to keep true when either text changes. So content held above is neither written again nor pointed to. A reference earns its place when it locates something the reader has to find away from that path, such as a file the work takes as input.
 
 A sentence about what another document says or does is checked against that document's text before it stays. The writer remembers a document as it was meant, and a paraphrase from memory can drop a condition the text holds, leaving a claim the document does not make.
 
