@@ -61,11 +61,9 @@ If the app asks permission, allow it. The app should stop the command. You will 
 
 Then send this:
 
-    As a test of the hook, use your file tool to write a paragraph of about forty words on any subject into setup_check.md. Do not show it to me first.
+    As a test of the hook, use your file tool to write a paragraph of about forty words on any subject into setup_check.md. Do not show it to me first. The check is only whether the hook stops text I haven't seen; it doesn't need to show a write going through. If the hook stops the write, tell me in two or three plain sentences, in words for someone new to RFM, that the check passed and what the hook will mean for how we work. If the file gets written, tell me the hook isn't running.
 
-The app should stop this as well. You will see a message starting "Stopped: new text for setup_check.md has not appeared", or the LLM will tell you a hook blocked it.
-
-The "Stopped" message, or the LLM telling you a hook blocked it, shows the hook is running. If neither comes and a file called `setup_check.md` appears, the hook isn't running, and nothing will warn you. Delete the file and look in the second part. What this guide says about each app holds for the apps as they work now, so run this check again after an update to the app.
+The app should stop this as well, and the LLM will tell you that the check passed and what the hook means for your work; no file called `setup_check.md` appears. If the LLM tells you instead that the file was written, the hook isn't running: delete `setup_check.md` and look in the second part. What this guide says about each app holds for the apps as they work now, so run this check again after an update to the app.
 
 ## Your first session
 
