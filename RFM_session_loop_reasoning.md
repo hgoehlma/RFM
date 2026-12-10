@@ -1,5 +1,5 @@
 # RFM: Session Loop, Reasoning
-`v1.1.0` // `module_reasoning` // [living]
+`v1.2.0` // `module_reasoning` // [living]
 
 ---
 
@@ -84,7 +84,7 @@ The LLM cannot see its own drift from inside a turn, where the pull to deliver i
 
 The working agreements file holds this project's agreements about how we work that no document owns. An agreement about a document's subject goes into that document, where it is read whenever that subject is worked on. Working agreements change on a different rhythm from the state of the work, so they sit in their own file, are not rewritten at every close, and change only through the look back.
 
-A working agreement reads "When X, do Y", with its reason in a sentence. The file is read at the open, and again at the close, where the look back weighs any change against it. In between, an agreement has to be recognized when its moment comes, so X is worded the way that moment will look. The reason lets either of us ask later whether the agreement still earns its place.
+A working agreement reads "When X, do Y", with its reason in a sentence. Y can fall to either of us or to both, and the agreement says which, as one partner says it to the other. The LLM reads the agreements in every session, and one written as an order to it pulls it toward carrying out instructions and away from the partnership. The human does not read the file, so an agreement whose part falls to the human also says that the LLM tells them when its moment comes. The reminder then comes when it can be acted on, and the human never has to open the file. The file is read at the open, and again at the close, where the look back weighs any change against it. In between, an agreement has to be recognized when its moment comes, so X is worded the way that moment will look. The reason lets either of us ask later whether the agreement still earns its place.
 
 Working agreements stay out of the project instructions. Those hold RFM's own text, the same in every project, and a project's agreement written into them would fork it.
 

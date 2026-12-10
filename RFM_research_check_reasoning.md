@@ -1,5 +1,5 @@
 # RFM: Research Check, Reasoning
-`v1.0.0` // `module_reasoning` // [living]
+`v1.1.0` // `module_reasoning` // [living]
 
 ---
 
@@ -54,13 +54,9 @@ The LLM reads the document's beliefs as how things are, and a page that could be
 
 A belief and the work that breaks it are often written in different words. A belief that a skill loads at the moment its description names is broken by work on how models choose among many tools, which never uses the word "skill". A search built from the belief, for it or against it, never reaches that work. The break condition names what a contrary result looks like, so the search is built from it. Where a belief states none, the subagent writes one and says so, so we know the condition is its own and not ours. How a tool behaves is looked up in the tool's own documentation, because accounts of a tool fall behind the tool.
 
-**Why the subagent says first whether anything has stopped holding**
-
-A subagent asked to search returns what it found, whatever it found. Asked first whether anything the document rests on has stopped holding, it has to judge before it lists, and each finding has to earn its place against that judgment. Where it found nothing, it says what it searched for. It does not call the document current, because a search that missed and a document that holds look the same from its result.
-
 **Why the LLM brings each finding as a question, and the evidence stays in the conversation**
 
-The LLM weighs each finding, because it knows what the document is for and the subagent does not. It gives its reason first and its view after, and names the findings it set aside with a line each. A finding comes with the pages the subagent read, so the human can read them too. They stay in the conversation. What changes in the document is decided together and written as how things now are, with no source and no date, like any other position the document holds. A finding asks whether our reasoning still stands, and the LLM brings it that way.
+A finding comes with the pages the subagent read, so the human can read them too. They stay in the conversation. What changes in the document is decided together and written as how things now are, with no source and no date, like any other position the document holds. A finding asks whether our reasoning still stands, and the LLM brings it that way.
 
 **Why a removal goes through a test in our own practice**
 

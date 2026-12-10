@@ -1,5 +1,5 @@
 # RFM: Carriers, Operational
-`v1.1.0` // `module_operational` // [living]
+`v1.2.0` // `module_operational` // [living]
 
 ---
 
@@ -54,11 +54,19 @@ Where no carrier reaches a behavior's moment, the behavior's entry says so.
 - Give a skill the least procedure its moment needs.
 - Write a skill as its prompt alone: no files beside it, and no setting that only one app acts on.
 
+## When a review returns
+
+When a subagent's work comes back with findings, from a reading of the project's documents or as the marks and notes on a derivative it wrote:
+- Judge each finding against what the document is for, giving your reason before your verdict.
+- Give an overview first: your verdict, where the skill asks for one, a line for each finding, and a line for each finding you set aside with why.
+- Then bring the findings one at a time, each with its quoted text, your position and why, starting with the one that would change the most. Findings small enough to settle together, such as wording changes in one passage, can come together.
+- Settle each finding with the human before the next. Change nothing before a change is agreed.
+
 ## Write hook
 
 The hook runs in Claude Code and Codex sessions opened on the project folder. Both apps run the same script, which sits in `.rfm/hooks/`. In Claude Code, `.claude/settings.json` registers it. In Codex, `.codex/hooks.json` registers it, and it runs only after the project folder is trusted and the hook approved in Codex. Codex runs the hook in the folder the conversation is opened on, which can be a subfolder of the project, and names no project folder to the hook. The registration finds the script by searching upward from that folder for `.rfm/hooks/`. It does not use the git root, because a project need not be a git repository, or may sit inside a larger one. The hook makes two checks.
 
-Guarded files: every `.md` file in the project named `[project]_[subject].md`, wherever it sits, and `AGENTS.md`. The handover note is not guarded. Folders whose names start with a dot, and `node_modules`, are not searched.
+Guarded files: every `.md` file in the project named `[project]_[subject].md`, wherever it sits, `AGENTS.md`, and the `SKILL.md` of each skill whose folder name starts with `rfm-`, in `.claude/skills/` or `.agents/skills/`. The handover note is not guarded. Other folders whose names start with a dot, and `node_modules`, are not searched.
 
 ### Shown check
 
@@ -77,9 +85,21 @@ Runs before each write or edit that the file tools make to a guarded file.
 Runs before each shell command, and always blocks.
 
 - Stop the command if it writes to a guarded file: output redirected into it (`>`, `>>`), `tee` into it, an in-place edit of it (`sed -i`, `perl -i`), `mv` or `cp` with it as the destination, or with a folder as the destination where the file would take a guarded name there, or a script run by `python`, `python3`, `node` or `ruby` whose command names a guarded file.
+- Stop the command if it runs the update script, `.rfm/rfm_update.py`. Tell the LLM that the update is the human's to start, and give the command for the human to run.
 - When it stops a command, tell the LLM to write guarded files with the file tools, so the shown check can see the change. When it stops a script, say first that the hook cannot tell whether the script writes, and that a guarded file is read with a command that only reads, such as `grep`, `sed -n` or `cat`.
 
 If the hook cannot run a check, it lets the tool call through, shows the human a line saying the check did not run, and tells the LLM the same, so that the LLM tells the human. The Codex desktop app does not show the line, so there the human hears of it only from the LLM. A transcript with no message from the human counts as a check that could not run. If the script cannot be started, Python exits with code 2, the code for a stop, so the app stops the tool call and gives the error to the LLM.
+
+## Update script
+
+The human runs `.rfm/rfm_update.py` from the project's top folder: in a terminal as `python3 .rfm/rfm_update.py`, or in Claude Code as `! python3 .rfm/rfm_update.py`.
+
+- Fetch the current version of every file setup puts into the project from the main branch of the canonical repository, the update script included.
+- List the files that differ from the project's copies, the files that are new, whether the settings files change, and the files in a place only RFM fills that the repository no longer has: the `rfm-` skill folders, `.rfm/` and `docs/RFM/`. If nothing differs, say so and stop.
+- Ask the human once whether to go ahead. Where the script cannot ask, as when it is run with `!` in Claude Code, show the list and say that running it again with `--yes` goes ahead. On yes, or with `--yes`, copy the new and changed files over and remove the ones the repository no longer has.
+- Merge the settings files, `.claude/settings.json` and `.codex/hooks.json`, instead of copying them. Remove every hook entry whose command contains `.rfm/hooks/`, add RFM's current entries, and set RFM's settings to their current values. Leave everything else in each file as it is. Create a settings file the project doesn't have.
+- If `.codex/hooks.json` changed, tell the human that Codex runs the hook again only once they approve it under Settings, then Hooks.
+- If the repository cannot be reached, say so and change nothing.
 
 ---
 

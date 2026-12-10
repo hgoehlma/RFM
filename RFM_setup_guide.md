@@ -2,7 +2,7 @@
 
 This guide is for you if you have decided to use RFM and are new to it. It assumes a new, empty project folder. The first part gets you to a working first session. The second part is for when something goes wrong.
 
-You need to be able to install an app, sign in to it and open a folder in it. The by-hand steps also need a terminal. RFM works in Claude Code or OpenAI's Codex, in the desktop app or the terminal, in sessions that run on your own computer. A cloud session won't work, because the hook described below runs only on the computer where it is installed.
+You need to be able to install an app, sign in to it and open a folder in it. The by-hand steps also need a terminal. RFM works in Claude Code or OpenAI's Codex, in the desktop app or the terminal, in sessions that run on your own computer. A cloud session won't work, because the hook described below can't be relied on to run there.
 
 We recommend the terminal. The desktop app puts much more of its own text into the LLM's context than the terminal does, nearly all of it before the first reply, and that text speaks of a user and of approvals. RFM's instructions ask the LLM to work with you as a partner; the app's text pulls it toward serving a user. How much this changes a session is not known yet. In the terminal you give up the file pane and the view of changes: you read drafts in the conversation and open files in an editor of your own. We compared the two in Claude Code, not in Codex.
 
@@ -16,7 +16,7 @@ Install Claude Code or Codex, make a new empty folder and open it in the app. Th
 
     Set up RFM in this folder by following the first part of https://raw.githubusercontent.com/hgoehlma/RFM/main/RFM_setup_guide.md. Save no memories in this session. Tell me in plain words what each step did, and then what is left for me to do.
 
-The setup puts three things into your folder: instructions the LLM gets in every session, skills, which are further instructions it loads when it needs them, and a hook, a small script that stops text going into a document before you have seen it.
+The setup puts these into your folder: instructions the LLM gets in every session, skills, which are further instructions it loads when it needs them, a hook, a small script that stops text going into a document before you have seen it, and a script you run to bring in RFM's newer files.
 
 When it has finished, go on to "If you use Codex" or "Check that it works".
 
@@ -32,11 +32,12 @@ If you would rather do it by hand, these are the steps.
 | `CLAUDE.md` | the project's top folder | One line that points Claude Code to `AGENTS.md` |
 | the `rfm-` folders | `.claude/skills/` | Skills: instructions the LLM loads when it needs them |
 | `rfm_write_hook.py` | `.rfm/hooks/` | The hook: a script that stops text going into a document before you have seen it |
+| `rfm_update.py` | `.rfm/` | The update: a script you run to bring in RFM's newer files |
 | `settings.json` | `.claude/` | Tells Claude Code to run the hook and turns its memory off |
 | `hooks.json` | `.codex/` | Tells Codex to run the hook |
 | `RFM_human_guide.md`, `RFM_glossary.md`, `RFM_top_level_reasoning.md`, `RFM_top_level_operational.md` | `docs/RFM/` | Reference. The human guide is for you to read. |
 
-In the download, the skills are in `.claude/skills/`, the hook in `.rfm/hooks/`, and the two settings files in `.claude/` and `.codex/`; the other files are at the top.
+In the download, the skills are in `.claude/skills/`, the hook in `.rfm/hooks/`, the update script in `.rfm/`, and the two settings files in `.claude/` and `.codex/`; the other files are at the top.
 
 **3. Let Codex find the skills.** In a terminal, in the project's top folder:
 
@@ -71,7 +72,23 @@ Tell the LLM what the project is about. Its replies should start by saying wheth
 
 The files alone do not make RFM work. The LLM works as a partner when you treat it as one: give your reasons, argue with it, let it argue with you. The human guide describes your side, so read it around your first session.
 
-**When RFM changes.** The files you copied stay as they are, and nothing tells you. To update, download the files again and copy the newer ones over yours, unless you have changed them.
+**When RFM changes.** RFM keeps changing. Your project keeps the version you copied in, and nothing tells you when there is a newer one. To update, run this in a terminal in the project's top folder:
+
+    python3 .rfm/rfm_update.py
+
+It lists what would change and asks you before it changes anything.
+
+In Claude Code you can run it in the session instead, by typing:
+
+    ! python3 .rfm/rfm_update.py
+
+There the script can't ask you, so it only shows what would change. To go ahead, type:
+
+    ! python3 .rfm/rfm_update.py --yes
+
+The LLM can't run it for you, because the hook stops it, so an update is always one you start.
+
+The update leaves your project with RFM's current files and none of its old ones. `AGENTS.md`, `CLAUDE.md`, the `rfm-` skills and everything in `.rfm/` and `docs/RFM/` are RFM's: the update replaces them, and removes skills and files in `.rfm/` and `docs/RFM/` that RFM no longer has. Keep your own files out of those places. Claude Code users often keep their own instructions in `CLAUDE.md`. In an RFM project those go into the project's documents, which you and the LLM write together. In the two settings files the update changes only RFM's entries, so your own settings stay. You can change one of RFM's files to suit your project, but the next update puts RFM's version back. A project that changes them has its own version of RFM, and keeping that up to date is then yours to do.
 
 # Second part: when something goes wrong
 

@@ -1,5 +1,5 @@
 # RFM: Derivation Skill, Reasoning
-`v1.0.0` // `module_reasoning` // [living]
+`v1.1.0` // `module_reasoning` // [living]
 
 ---
 
@@ -53,9 +53,9 @@ Before carrying something out, the LLM says what was agreed. In a derivation tha
 
 The session's own context fills the gaps the sources leave. A derivative written in the session can read as faithful even where the sources alone would not have carried it. So a subagent that holds only the source files does the derivation. A reader can pass over a point the sources leave open, but a deriver has to write something there, so deriving finds gaps that reading misses. The subagent marks each place where it had to interpret, guess or bring something from outside the files. Those marks show where the sources are thin, and we work out what goes into them. A subagent that read other files could fill a gap from them without marking it, and its marks would no longer show what the sources carry, so that derivation runs again.
 
-**Why the subagent sets aside how it is asked to collaborate**
+**Why the subagent writes what the sources say, even where it disagrees**
 
-The subagent carries the project's standing instructions, and in an RFM project those ask it to challenge, propose and discuss. A deriver acting on them improves on the sources where it would have decided differently, and the derivative then says things nobody decided. So for this task it sets aside only how the instructions ask it to work, and writes what the sources say. Where it thinks a decision in the sources is wrong, it says so beside the derivative and still writes what the source says. It marks a guess only where another reading would change what the derivative says or does. A word choice the sources leave open is part of deriving, not a gap.
+Where the subagent thinks a decision in the sources is wrong, it says so beside the derivative and still writes what the source says. It marks a guess only where another reading would change what the derivative says or does. A word choice the sources leave open is part of deriving, not a gap.
 
 **Why a gap comes back marked**
 
@@ -75,7 +75,7 @@ The subagent and the cross-document sweep both have the LLM's pull to find somet
 
 **Why the derivative is shown with the findings**
 
-The always-on instructions ask for a draft before anything goes into a document. A derivative is written from its sources rather than shaped in conversation, so it is shown once it is written, together with the subagent's marks and notes and the cross-document sweep's findings, which say where to look. The frame says so before anything is written, so agreeing the frame is agreeing to see the derivative this way.
+The always-on instructions ask for a draft before anything goes into a document. A derivative is written from its sources rather than shaped in conversation, so it is shown whole once it is written, because the subagent's marks and notes and the cross-document sweep's findings point into it and say where to look. The frame says so before anything is written, so agreeing the frame is agreeing to see the derivative this way.
 
 ## The Boundaries
 

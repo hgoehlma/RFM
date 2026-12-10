@@ -1,5 +1,5 @@
 # RFM: Sweeps, Operational
-`v1.0.0` // `module_operational` // [living]
+`v1.1.0` // `module_operational` // [living]
 
 ---
 
@@ -14,12 +14,7 @@ Run a sweep in a subagent, not in the session, when we agree on one, whichever o
 
 ## When it returns
 
-Read the findings against what the document is for, and judge each finding before you settle whether you agree the document holds. Then tell the human:
-- whether you agree the document holds;
-- the findings you think would change something for someone using the document, each with the quoted text, your position and why;
-- the ones you set aside, a line each on why.
-
-Then we decide together what changes. Change nothing before that.
+Your verdict is whether you agree the document holds. A finding counts if it would change something for someone using the document.
 
 ## Shared opening
 

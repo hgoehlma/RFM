@@ -20,12 +20,12 @@ Run this read in a subagent, not in this session: what you know from this conver
 - Compare the files the subagent says it opened with the files handed. If it opened any other, the run is void: say so and launch once more. If the second run also opens another file, tell me both runs are void.
 - Put each restatement beside the passage it restates, both quoted, and mark the pair same or differs. Differs is a finding.
 - For each guess and each objection, quote the passage in the handed files that answers it. Where you can quote none, it is a finding. Where you know the answer only from this conversation or from a file outside the set, it is still a finding: say what you take the answer to be and that it lives only in the conversation.
-- Judge each finding, giving your reason before your verdict, because a verdict given first pulls you toward your own reading. Then tell me:
-  - the task and the files the subagent opened;
-  - the findings you think would change something for a reader of these files, each with the quoted text, your position and why;
-  - the ones you set aside, a line each on why. Never set one aside because you know the answer.
+- Judge each finding, giving your reason before your verdict, because a verdict given first pulls you toward your own reading. Then:
+  - Give me an overview first: the task and the files the subagent opened, a line for each finding you think would change something for a reader of these files, and a line for each finding you set aside, with why. Never set one aside because you know the answer.
+  - Then bring the findings one at a time, each with the quoted text, your position and why, starting with the one that would change the most. Findings small enough to settle together, such as wording changes in one passage, can come together.
+  - We settle each finding before the next, and decide together what goes into the documents. Change nothing before a change is agreed.
 
-Then we decide together what goes into the documents. Change nothing before that. Report a run with no findings as no findings for this reader, these files and this task, never as the files being sufficient.
+Report a run with no findings as no findings for this reader, these files and this task, never as the files being sufficient.
 
 ## Subagent prompt
 

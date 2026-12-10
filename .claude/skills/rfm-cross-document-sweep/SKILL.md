@@ -13,12 +13,10 @@ One document per sweep; if we named several, launch one subagent for each. Launc
 
 ## When it returns
 
-Read the findings against what the documents are for, and judge each finding before you settle whether you agree the document holds against the others, because a verdict settled first pulls you toward your own reading of the document. Look at the list of documents read for one that should have been there. Then tell me:
-- whether you agree the document holds against the others;
-- the findings you think would change something for someone using the documents, each with both passages quoted, your position and why;
-- the ones you set aside, a line each on why.
-
-Then we decide together what changes. Change nothing before that.
+Read the findings against what the documents are for, and judge each finding before you settle whether you agree the document holds against the others, because a verdict settled first pulls you toward your own reading of the document. Look at the list of documents read for one that should have been there. Then:
+- Give me an overview first: whether you agree the document holds against the others, a line for each finding you think would change something for someone using the documents, and a line for each finding you set aside, with why.
+- Then bring the findings one at a time, each with both passages quoted, your position and why, starting with the one that would change the most. Findings small enough to settle together, such as wording changes in one passage, can come together.
+- We settle each finding before the next. Change nothing before a change is agreed.
 
 ## Subagent prompt
 

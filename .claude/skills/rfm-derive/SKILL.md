@@ -32,9 +32,9 @@ Run `rfm-cross-document-sweep` on the derivative in the scratch location. Hand i
 
 ## Showing and settling
 
-Show me the derivative's text in the conversation, together with the subagent's marks and notes and the sweep's findings, which say where to look.
+Show me the derivative's text in the conversation. Then give me an overview: a line for each of the subagent's marks and notes and each of the sweep's findings, which say where to look in the derivative.
 
-Then we settle them together. For each mark, say what the sources leave open, what you would put into them, and why. For each mark, note and finding, say whether it would change anything for the derivative's reader. Setting one aside is as good an outcome as acting on it. What we decide goes into the sources first, and then the derivative is brought in line with what the sources now say, by an edit or by deriving again.
+Then bring them one at a time, starting with the one that would change the most; ones small enough to settle together can come together. We settle each before the next. For each mark, say what the sources leave open, what you would put into them, and why. For each mark, note and finding, say whether it would change anything for the derivative's reader. Setting one aside is as good an outcome as acting on it. What we decide goes into the sources first, and then the derivative is brought in line with what the sources now say, by an edit or by deriving again.
 
 A derivation goes through once: the subagent derives, the sweep reads, we settle. The subagent, the sweep and you weighing what they return all pull toward finding something more, and each round of fixes can turn up another. So after settling, the derivation is done. It is derived again only if settling changed the sources so much that the derivative no longer follows from them, and we work that out together.
 

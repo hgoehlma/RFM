@@ -1,5 +1,5 @@
 # RFM: Sweeps, Reasoning
-`v1.0.0` // `module_reasoning` // [living]
+`v1.1.0` // `module_reasoning` // [living]
 
 ---
 
@@ -16,8 +16,6 @@ A reader asked to find problems finds them, whether or not the document holds. W
 **[AS-ANCHOR] - A reader without the writing session's context sees failures its writers read as sound.** The writers know what each term means and what a gap was meant to hold, so they read the document as they meant it. A reader who has only the document reads what is there. This breaks if the writers reviewing their own document are shown to find as much as a fresh reader does.
 
 **[AS-ONEJOB] - Each kind of reading needs attention the others would divert.** Judging where content sits, how a sentence reads, and what passes between two documents are different readings. One pass asked to do several does each of them shallowly. This breaks if a single pass is shown to find what separate passes find.
-
-**[AS-SORT] - The LLM that helped write the document can judge a finding put in front of it, even though it could not find it.** Reading its own document, the LLM takes a duplicated argument for thoroughness and passes it. Shown the two passages quoted side by side, it no longer has to find anything. It has to judge whether merging them would change anything for someone using the document, and that takes knowing what the document is for, which the LLM has. This breaks if the LLM, shown the quoted passages, still reads them as it read them while writing, and sets valid findings aside.
 
 ## The Landscape
 
@@ -37,8 +35,6 @@ How does a finished document get read for failures its writer cannot see?
 
 **A sweep prompt pasted into a fresh conversation.** The reader has only the document and the prompt, and it finds failures. Rejected because the findings come back in another conversation, away from the LLM that knows what the document is for, so nobody judges them before the human has to sort them.
 
-**Findings relayed to the human for ruling.** A subagent returns findings, and the LLM passes them on untouched for the human to rule on. Rejected because the human gets the whole list to sort, while the LLM, which could judge each finding, keeps its view to itself.
-
 **A separate sweep reading a reasoning document against its operational one.** It checks whether each need in the reasoning is covered in the operations. Rejected because reading a reasoning document against its operational one is the same reading as reading any two documents against each other, and a sweep limited to one pair lets two reasoning documents that state opposite things about one practice pass.
 
 ## The Chosen Direction and Why
@@ -46,18 +42,6 @@ How does a finished document get read for failures its writer cannot see?
 **Why a subagent with only the document**
 
 Those who wrote the document read it as they meant it, so the review goes to a subagent that was not in the session. It gets the document and the review the human and the LLM agreed on, and, like any subagent, its standing instructions, which include the always-on instructions. It gets nothing about what the document was meant to say, because that would hand it the writers' reading.
-
-**Why the subagent sets aside how it is asked to collaborate**
-
-The standing instructions ask for a partner who proposes and builds in conversation. A reader that proposes changes turns the review back into writing, and the LLM would be sorting a partner's draft instead of a reader's findings. For this task it reads and reports, and changes no file.
-
-**Why the subagent says first whether the document holds**
-
-A reader asked to find problems returns a list whatever the document's state. Asked first whether the document holds overall, it has to judge the document before it lists anything, and a finding has to earn its place against that judgment. A pass that finds nothing reports what it read and the questions it put to it. It does not call the document clean, because a shallow pass and a sound document look the same from its result.
-
-**Why the LLM sorts, and says what it set aside**
-
-The LLM could not find these failures itself, but it can judge one put in front of it, and it knows what the document is for. So it judges which findings would change something for someone using the document. It says first whether it agrees the document holds, and gives its reason on each finding before its verdict, because a model judging its own work leans toward it, and stating the reason first is expected to reduce that, though this is not yet tested. The findings it sets aside are named with a line each, so the human can pick one back up. Then we decide together what changes.
 
 **Why one kind of reading per sweep**
 
@@ -106,14 +90,6 @@ It judges what passes between documents. It also reads the document against the 
 **Not the changes.** A sweep changes nothing. What changes is decided together afterwards, and carried out like any agreed work.
 
 ## The Open Questions
-
-**[OQ-SETASIDE] Does a subagent set aside its standing instructions when the prompt that starts it says to?**
-
-If it comes back proposing changes in a partner's voice, or asking questions instead of reporting, that prompt needs rewording.
-
-**[OQ-HOLDS] Does asking first whether the document holds shorten the list?**
-
-If the subagent still returns a long list behind a verdict that the document holds, the question is not doing its work, and the sorting falls back on the LLM alone.
 
 **[OQ-PROPOSE] Does the LLM propose a sweep at the moments it would help?**
 

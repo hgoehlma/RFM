@@ -108,6 +108,24 @@ What helps is asking of each finding: so what, would this change anything for so
 
 ---
 
+**When the same thing keeps coming back**
+
+You notice you have said it before. You explain again where the budget figures come from, or that the board wants it shorter. It is small each time, and each time one of you fixes it.
+
+A fix made by hand holds only as long as one of you catches it, and on a tired day neither of you does. A working agreement carries it instead. It sits in a file the LLM reads at the start of every session, and when the moment for your part comes, it tells you. Because every agreement is read every time, they stay few: one is added only when something keeps going wrong, and one nobody needs any longer goes.
+
+What helps is raising it at the look back at the end of a session. An agreement says who does what, you, the LLM or both of you, and why, the way you would put it to a partner:
+
+- "When a change touches the budget figures, check them against the finance sheet before we write them in. The sheet changes every week and the documents don't."
+- "I work on one computer at a time and push at every close, and you remind me when we close. The project syncs between my computers, and git breaks when both write at once."
+- "When we write for the board, you bring the points and I write the sentences. The board knows my voice."
+
+An agreement written as an order to the LLM pushes it toward the role of a tool, the same way an angry message does.
+
+If what keeps coming back is about how any human and LLM work together, not about your project, RFM may need it too. Add the agreement anyway, so you don't have to wait, say in it that you passed it on, and tell us in the Discussions of RFM's repository on GitHub. Once RFM covers it, the look back can drop the agreement.
+
+---
+
 **When your energy drops**
 
 It rarely announces itself. You notice afterwards that you stopped being surprised a while ago, that you no longer feel like pushing back, that you read the last reply and accepted it because checking it felt like more work than moving on. The session still feels productive.

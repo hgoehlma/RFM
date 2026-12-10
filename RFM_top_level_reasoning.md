@@ -1,5 +1,5 @@
 # Reasoning-First Methodology
-`v1.1.0` // `top_level_reasoning` // [living]
+`v1.2.0` // `top_level_reasoning` // [living]
 
 ---
 
@@ -92,6 +92,8 @@ The entries take the same shape too. An entry that other parts of its document r
 Operational documents have no fixed sections, because what they specify differs from one to the next.
 
 A filename tells someone looking through a folder, before opening anything, which project a document belongs to, what it is about, and what kind of document it is: a reasoning or operational document, or another kind such as the map, which lists the project's documents, or the glossary. In a reasoning or operational document, the line under the title tells the reader who has the document open what the filename does not: the version they are reading, whether it belongs to the top level or a module, and that it is living, expected to change as the work does.
+
+A project's documents start in the project's top folder. Someone who opens the folder sees them there, without knowing where to look or having to ask. In a project that also holds code or data, the documents share the folder with those files, and the project's tag at the start of each filename keeps them together in a sorted list. The documents move into folders only when the human and the LLM agree to, once finding one in a long list has become harder than knowing which folder holds it.
 
 **Why a document reads upward and does not repeat what sits above it**
 
@@ -191,7 +193,7 @@ A project's look back changes how that project works. A project that rewrites a 
 
 **Not a substitute for knowing the field.** RFM keeps the reasoning about a project where a later reader can test it. It does not supply knowledge of the domain. The reasoning is as sound as what the human and the LLM know of the field between them. Where neither knows enough, a mistake can enter the documents and read as well reasoned.
 
-**Not for every app.** The carriers are written for Claude Code and OpenAI's Codex, in sessions run on the human's own computer. A check that runs before each change to a file needs the files on the machine where the session runs, and a session in the cloud works on a copy without it. Working with RFM in another app is a fork: the carriers are derived again from their reasoning for that app.
+**Not for every app.** The carriers are written for Claude Code and OpenAI's Codex, in sessions run on the human's own computer, because only there is the hook known to run. Working with RFM in another app is a fork: the carriers are derived again from their reasoning for that app.
 
 **Not a way to recover the reasoning behind work already done.** RFM starts from the reasoning, and the work follows from it. Asked to write down the reasons for work already done, an LLM supplies reasons that fit what exists, and they read as well reasoned whether or not they were the actual ones.
 

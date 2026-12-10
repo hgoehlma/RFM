@@ -27,7 +27,10 @@ PROJECT = os.path.dirname(os.path.dirname(HOOK_DIR))
 GUARDED_NAME = re.compile(r"^[^_]+_.+\.md$")  # [project]_[subject].md
 GUARDED_ALWAYS = "AGENTS.md"
 NOT_GUARDED_ENDING = "_handover.md"
-SKIPPED_FOLDER = "node_modules"  # as well as folders whose names start with a dot
+SKILL_FOLDERS = ((".claude", "skills"), (".agents", "skills"))
+SKILL_PREFIX = "rfm-"  # RFM's own skills; a project's own skills are not guarded
+SKILL_FILE = "SKILL.md"
+SKIPPED_FOLDER = "node_modules"  # as well as other folders whose names start with a dot
 
 
 class CheckFailed(Exception):
@@ -49,9 +52,16 @@ def skipped_folder(name):
     return name.startswith(".") or name == SKIPPED_FOLDER
 
 
+def rfm_skill(parts):
+    return (len(parts) == 4 and tuple(parts[:2]) in SKILL_FOLDERS
+            and parts[2].startswith(SKILL_PREFIX) and parts[3] == SKILL_FILE)
+
+
 def guarded(path):
     rel = os.path.relpath(path, PROJECT)
     parts = rel.split(os.sep)
+    if rfm_skill(parts):
+        return True
     if parts[0] == os.pardir or any(skipped_folder(p) for p in parts[:-1]):
         return False
     return guarded_name(parts[-1])
@@ -63,6 +73,17 @@ def guarded_paths():
         for name in names:
             if guarded_name(name):
                 yield os.path.join(folder, name)
+    seen = set()  # .agents/skills is often a link to .claude/skills
+    for top, sub in SKILL_FOLDERS:
+        skills = os.path.join(PROJECT, top, sub)
+        if not os.path.isdir(skills):
+            continue
+        for skill in sorted(os.listdir(skills)):
+            path = os.path.join(skills, skill, SKILL_FILE)
+            if skill.startswith(SKILL_PREFIX) and os.path.isfile(path):
+                if os.path.realpath(path) not in seen:
+                    seen.add(os.path.realpath(path))
+                    yield path
 
 
 # Shown check
@@ -305,16 +326,20 @@ def patch_check(data):
 SEGMENT = re.compile(r"\|\||&&|[;|\n]")
 REDIRECT = re.compile(r"(?:&|\d)?>>?\|?\s*([^\s;&|<>]+)")
 INTERPRETERS = ("python", "python3", "node", "ruby")
+UPDATE_SCRIPT = "rfm_update.py"  # the update is the human's to start
 
 
 def guarded_names():
-    return {os.path.basename(p) for p in guarded_paths()}
+    # A skill is named by its folder as well, since every skill's file is SKILL.md.
+    return {os.path.join(os.path.basename(os.path.dirname(p)), SKILL_FILE)
+            if os.path.basename(p) == SKILL_FILE else os.path.basename(p)
+            for p in guarded_paths()}
 
 
 def shell_targets(command, cwd):
     targets = [m.group(1) for m in REDIRECT.finditer(command)
                if not m.group(1).startswith("&")]
-    scripted = False
+    scripted = updating = False
     for seg in SEGMENT.split(command):
         try:
             toks = shlex.split(seg)
@@ -324,6 +349,9 @@ def shell_targets(command, cwd):
             continue
         name, args = os.path.basename(toks[0]), toks[1:]
         plain = [a for a in args if not a.startswith("-")]
+        if name == UPDATE_SCRIPT or (name in INTERPRETERS and plain
+                                     and os.path.basename(plain[0]) == UPDATE_SCRIPT):
+            updating = True
         if name == "tee":
             targets += plain
         elif name in ("sed", "perl") and any(a.startswith("-i") or a == "--in-place" for a in args):
@@ -347,12 +375,18 @@ def shell_targets(command, cwd):
     if scripted:
         # The hook sees a script's text, not what it does, so naming a guarded file is enough.
         named = [n for n in guarded_names() if n in command and n not in hits]
-    return hits, named
+    return hits, named, updating
 
 
 def shell_check(data):
     command = data.get("tool_input", {}).get("command", "")
-    hits, named = shell_targets(command, data.get("cwd", PROJECT))
+    hits, named, updating = shell_targets(command, data.get("cwd", PROJECT))
+    if updating:
+        sys.stderr.write(
+            "Stopped: this command runs the update script, and the update is the human's to "
+            "start. Tell the human to run it: in a terminal in the project's top folder as "
+            "python3 .rfm/rfm_update.py, or in Claude Code as ! python3 .rfm/rfm_update.py\n")
+        return 2
     if not hits and not named:
         return 0
     if hits:

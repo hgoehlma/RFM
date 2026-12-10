@@ -1,5 +1,5 @@
 # RFM: Fresh-Read Skill, Reasoning
-`v1.0.0` // `module_reasoning` // [living]
+`v1.1.0` // `module_reasoning` // [living]
 
 ---
 
@@ -62,13 +62,9 @@ A fresh read is run for one of two tasks: understanding the files as someone new
 
 A reader that misreads with confidence reports no guess, because nothing felt missing. Restating each section in two or three sentences of its own shows how the reader understood it. The LLM puts each restatement beside the passage it restates, and a restatement that differs from its source is a finding. A fresh reader also sometimes meets a gap and reports it as a fault in the document: a step that seems wrong, or two passages that seem to conflict. The objections come back as a list of their own, and each is treated as a possible gap.
 
-**Why the reader sets aside how the standing instructions ask it to collaborate**
+**Why a finding closes only on a quoted passage**
 
-Inside a project, the reader carries the project's standing instructions, and in an RFM project those ask it to challenge, propose and discuss. A reader acting on them argues with the documents instead of reporting what it could not follow. The prompt sets aside only how the instructions ask the reader to work, and the reader reports. The weighing happens in the session.
-
-**Why the LLM gives its view on each finding, and why a finding closes only on a quoted passage**
-
-The LLM cannot find these gaps itself, but it knows what the documents are for and can judge a finding put in front of it. If it passed the findings on untouched, the human would sort them alone while the LLM kept its view to itself. So the LLM says for each finding what it thinks and why, and we decide together what changes. The LLM's view has one limit here. Its context is what fills the gaps, so a finding it judges clear may be clear only to those who were there. A finding closes only where the LLM can quote the passage in the handed files that answers it. Where the LLM knows the answer but cannot quote it, it says what it takes the answer to be and that the answer lives only in the conversation, and we decide whether it goes into the documents.
+The LLM's view on a finding has one limit here. Its context is what fills the gaps, so a finding it judges clear may be clear only to those who were there. A finding closes only where the LLM can quote the passage in the handed files that answers it. Where the LLM knows the answer but cannot quote it, it says what it takes the answer to be and that the answer lives only in the conversation, and we decide whether it goes into the documents.
 
 **Why a clean run says nothing about whether the files are sufficient**
 

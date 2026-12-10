@@ -1,5 +1,5 @@
 # RFM: Top Level, Operational
-`v1.0.0` // `top_level_operational` // [living]
+`v1.1.0` // `top_level_operational` // [living]
 
 ---
 
@@ -48,7 +48,7 @@ An operational document is written the same way. It gives the what, and leaves t
 - Keep the map in its own file, `[project]_map.md`, with a tree that shows each document's parent.
 - For a file that is neither a source nor a derivative, say in the map what the file is and that a change to it is made there.
 - Refer to documents by filename, and keep filenames unique across the project.
-- Group files into folders if that helps the project. The folders do not have to follow the tree.
+- Keep the project's documents in the project's top folder. Group them into folders only once we have agreed to; the folders do not have to follow the tree.
 
 ## IDs
 

@@ -1,5 +1,5 @@
 # RFM: Research Check, Operational
-`v1.0.0` // `module_operational` // [living]
+`v1.1.0` // `module_operational` // [living]
 
 ---
 
@@ -14,12 +14,7 @@ Run the check when we agree on one, whichever of us proposed it, in a subagent t
 
 ## When it returns
 
-Read each finding against what the document is for, and judge it before you speak. Then tell the human:
-- whether you agree that something has stopped holding, or that nothing has;
-- the findings you think would change the reasoning, each with the belief quoted, the pages the subagent read, your position and why;
-- the ones you set aside, a line each on why.
-
-Bring each finding as a question about whether our reasoning still stands. Then we decide together what changes, and change nothing before that. When a change is agreed, write the new position into the document as how things now are, with no source and no date.
+Your verdict is whether you agree that something has stopped holding, or that nothing has. A finding counts if it would change the reasoning, and comes with the belief quoted and the pages the subagent read. Bring each finding as a question about whether our reasoning still stands. When a change is agreed, write the new position into the document as how things now are, with no source and no date.
 
 When a finding says something the project relies on is no longer needed, propose a test we can run in the project's own practice, and say what result would show it can go. Remove nothing on outside evidence alone.
 
