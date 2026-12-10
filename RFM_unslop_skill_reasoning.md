@@ -1,5 +1,5 @@
 # RFM: Unslop Skill, Reasoning
-`v1.0.0` // `module_reasoning` // [living]
+`v1.0.1` // `module_reasoning` // [living]
 
 ---
 
@@ -80,9 +80,7 @@ A list catches only what it names. A pass that finds nothing says nothing about 
 
 ## The Open Questions
 
-**[OQ-LOAD] Does the open skill's load step bring the skill in at every session start?**
-
-If the patterns show in a session's first replies, the load was missed and needs another way in.
+*No Open Questions at this time.*
 
 ## The Hard Lessons
 

@@ -1,5 +1,5 @@
 # RFM: Drafting Skill, Reasoning
-`v1.1.0` // `module_reasoning` // [living]
+`v1.1.1` // `module_reasoning` // [living]
 
 ---
 
@@ -76,10 +76,6 @@ Where the research finds no settled words for the problem, each new term the wor
 **Not RFM's own documents in particular.** The skill goes to every project run with RFM and holds nothing about RFM's own set.
 
 ## The Open Questions
-
-**[OQ-LOAD] Does the always-on instruction to load the skill reliably produce the load?**
-
-The trigger is weak and a miss is silent. If the load is often missed, the skill needs a second way in.
 
 **[OQ-RAN] Without the check printed, does a missed check show?**
 

@@ -1,5 +1,5 @@
 # RFM: Carriers
-`v1.3.1` // `module_reasoning` // [living]
+`v1.4.0` // `module_reasoning` // [living]
 
 ---
 
@@ -169,9 +169,9 @@ When RFM changes, a project's copies of its text stay as they were: `AGENTS.md`,
 
 The line at about a sentence and the loose match are set by reasoning, not by use. Set too low, the check catches word swaps and small fixes that need no showing. Set too high or too loose, it lets unshown sentences through. A stop on text the human has read shows that the line is too strict, and either of us sees it in the session. Text let through unshown leaves no sign.
 
-**[OQ-SKILLLOAD] How often does the LLM leave a skill unloaded when the moment needs it?**
+**[OQ-SKILLLOAD] Which carrier brings a skill in at its moment?**
 
-The choices about skill descriptions rest on the LLM sometimes not loading a skill at a moment it applies. How often this happens is not known. In sessions where the work went well, a skill left unloaded would have looked like ordinary work, so that impression does not settle it either way. The transcripts the app keeps of local sessions show which skills were loaded and when; once there are enough of them, they answer this. If it is rare, the sentence on what goes wrong without the skill is more than the problem needs. If it is common, a skill whose moment the LLM misses needs another carrier, such as a hook or the human naming it.
+In sessions that start with the open, the LLM loads the drafting skill before its first write to a document in nearly every session, in Claude Code and in Codex. In those sessions several carriers are in place at once: the description's sentence on what goes wrong without the skill, the always-on line that names the drafting skill, the open at the start, and a conversation already working the way RFM describes. The file-write skill, which no always-on line names, loads in nearly every session that writes to a file, so the always-on line cannot be the whole explanation. Which carrier does the work is not known, so none can be dropped on the strength of how reliably the skill loads. In Codex, the sessions that wrote to a document without loading the drafting skill had skipped the open. If sessions that skip the open miss the skill often, the open carries much of the load, and a practitioner who skips it loses the skills without seeing it. A real session cut just before a moment, continued once with the open and once without and given the same next message, would tell these apart.
 
 **[OQ-OUTPUTSTYLE] Would an output style reduce the pull at a cost worth paying?**
 
