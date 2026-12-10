@@ -86,7 +86,11 @@ There the script can't ask you, so it only shows what would change. To go ahead,
 
     ! python3 .rfm/rfm_update.py --yes
 
+In Codex, run it in a terminal; a `!` typed in the Codex app goes to the LLM, which the hook stops.
+
 The LLM can't run it for you, because the hook stops it, so an update is always one you start.
+
+If your project is in git, commit the update on its own, apart from your own work, so the project's history shows when each version of RFM came in.
 
 The update leaves your project with RFM's current files and none of its old ones. `AGENTS.md`, `CLAUDE.md`, the `rfm-` skills and everything in `.rfm/` and `docs/RFM/` are RFM's: the update replaces them, and removes skills and files in `.rfm/` and `docs/RFM/` that RFM no longer has. Keep your own files out of those places. Claude Code users often keep their own instructions in `CLAUDE.md`. In an RFM project those go into the project's documents, which you and the LLM write together. In the two settings files the update changes only RFM's entries, so your own settings stay. You can change one of RFM's files to suit your project, but the next update puts RFM's version back. A project that changes them has its own version of RFM, and keeping that up to date is then yours to do.
 

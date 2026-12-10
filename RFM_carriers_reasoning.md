@@ -1,5 +1,5 @@
 # RFM: Carriers
-`v1.3.0` // `module_reasoning` // [living]
+`v1.3.1` // `module_reasoning` // [living]
 
 ---
 
@@ -157,7 +157,7 @@ Each app's part of the hook stays small: it reads that app's record of the conve
 
 **Why a project takes RFM's newer text through a script the human starts**
 
-When RFM changes, a project's copies of its text stay as they were: `AGENTS.md`, the skills, the hook and its settings. The LLM cannot copy the newer ones over, because the hook stops it. The hook cannot tell text from the canonical repository apart from text written in the session. Text copied unchanged from the canonical repository was not written in the session. The human chose to take it, and what they need to see is which files change. So the update is a script that the human starts. It fetches RFM's current files from the canonical repository, lists what would change, and once the human agrees, leaves the project with RFM's current files and none of its old ones. An old skill left behind would still be loaded when its moment comes, and act on instructions RFM has dropped. A command the human runs is not one of the LLM's tool calls, so the hook does not see it, and the script works the same in any app and in a terminal. The hook stops the LLM from running the script, so that the update stays one the human starts. The script overwrites a file the project has changed. A project that changes RFM's text is a fork, and takes RFM's changes by hand.
+When RFM changes, a project's copies of its text stay as they were: `AGENTS.md`, the skills, the hook and its settings. The LLM cannot copy the newer ones over, because the hook stops it. The hook cannot tell text from the canonical repository apart from text written in the session. Text copied unchanged from the canonical repository was not written in the session. The human chose to take it, and what they need to see is which files change. So the update is a script that the human starts. It fetches RFM's current files from the canonical repository, lists what would change, and once the human agrees, leaves the project with RFM's current files and none of its old ones. An old skill left behind would still be loaded when its moment comes, and act on instructions RFM has dropped. A command the human runs is not one of the LLM's tool calls, so the hook does not see it. In Claude Code the human can run the script from the session; in the Codex app a command typed there goes to the LLM, so the human runs it in a terminal. The hook stops the LLM from running the script, so that the update stays one the human starts. The script overwrites a file the project has changed. A project that changes RFM's text is a fork, and takes RFM's changes by hand.
 
 ## The Boundaries
 
