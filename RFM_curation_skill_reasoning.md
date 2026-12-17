@@ -1,5 +1,5 @@
 # RFM: Curation Skill, Reasoning
-`v1.0.0` // `module_reasoning` // [living]
+`v1.0.1` // `module_reasoning` // [living]
 
 ---
 
@@ -30,7 +30,7 @@ What do people reach for when a living document's entries stop being true and no
 
 **The gap:** none of these asks of each entry whether it still does its section's job, and none allows for the fact that whoever judges is the one holding the content.
 
-## The Options Considered
+## The Other Answers Explored
 
 **Brakes on every cut.** Every cut is treated as a structural change: named as one, with evidence that its situation cannot recur and a statement of what it loses. Rejected because each entry can still be argued for, so nearly every entry is kept and documents only grow.
 

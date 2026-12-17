@@ -1,5 +1,5 @@
 # RFM: Fresh-Read Skill, Reasoning
-`v1.1.0` // `module_reasoning` // [living]
+`v1.1.1` // `module_reasoning` // [living]
 
 ---
 
@@ -36,9 +36,9 @@ What exists for finding where a document leaves gaps that a reader without the w
 
 **The gap:** nothing reads a set of documents in a context that holds only them and returns both what the reader had to guess and how it understood each part, without a human participant or runnable tests.
 
-## The Options Considered
+## The Other Answers Explored
 
-*No Options Considered at this time.*
+*No Other Answers Explored at this time.*
 
 ## The Chosen Direction and Why
 

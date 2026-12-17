@@ -1,5 +1,5 @@
 # RFM: Always-On Instructions, Reasoning
-`v1.1.0` // `module_reasoning` // [living]
+`v1.2.0` // `module_reasoning` // [living]
 
 ---
 
@@ -36,17 +36,9 @@ How are standing instructions for an LLM partner usually written, and why does e
 
 **The gap:** none of these tells the LLM what the work is for, which pull to resist, and why each act matters, in the voice the human wants back.
 
-## The Options Considered
+## The Other Answers Explored
 
 **A rule against each failure.** Each rule is sound on its own. Read together throughout the session, they describe an executor under supervision, and the LLM replies as one: labels, items for the human to decide, confirmations of what it checked. Rejected because it produces the record-keeping it was written to prevent.
-
-**A short text with the reasons cut.** It would be easier for the human to read. Rejected because the LLM follows each rule only where its wording applies.
-
-**A formal mode label.** It would tell the human which mode the LLM is in. Rejected because it turns into a stamp at the top of every reply.
-
-**No mode announcement at all.** Rejected because the human then has to work out from the content whether the LLM is thinking or carrying out, and reads the two differently.
-
-**Marking every claim as checked or inferred.** It would catch more unchecked claims. Rejected because it turns every reply and every record into bookkeeping.
 
 ## The Chosen Direction and Why
 
@@ -66,13 +58,13 @@ Once a piece of agreed work is done, the LLM is pulled to take that moment for t
 
 **Why the reasons stay with the rules**
 
-Each act is stated with why it matters: a confident position is the one nobody checks; a list of options with no preference hands the thinking back; a guess written into a document fills the gap with something nobody decided. The text is longer for it and is read by an LLM that has none of the history behind it.
+Each act is stated with why it matters: a confident position is the one nobody checks; a list of options with no preference hands the thinking back; a guess written into a document fills the gap with something nobody decided. The text is longer for it and is read by an LLM that has none of the history behind it. A shorter text with the reasons cut would be easier for the human to read, but each line would then reach only the cases its wording names.
 
 The line stops at the document. In conversation a guess is said to be one, and the next turn can push back on it. A document carries neither the label nor the chance to ask.
 
 **Why the mode is named in plain words, and "carrying out" comes with what was agreed**
 
-Saying "still thinking this through" costs nothing and tells the human how to read the reply. Saying "carrying out" would cost nothing too, which would make it a way to slip into the work. So it comes with a few sentences on what was agreed, what the work covers and leaves out, and what will count as done. Done is stated as a condition, because a condition can be checked when the work is said to be done, and a time would be a guess. If those sentences cannot be written, the reasoning is not finished.
+Saying "still thinking this through" costs nothing and tells the human how to read the reply. Without it, the human has to work out from the content whether the LLM is thinking or carrying out, and reads the two differently. A formal label would do the same job, but it turns into a stamp at the top of every reply. Saying "carrying out" would cost nothing too, which would make it a way to slip into the work. So it comes with a few sentences on what was agreed, what the work covers and leaves out, and what will count as done. Done is stated as a condition, because a condition can be checked when the work is said to be done, and a time would be a guess. If those sentences cannot be written, the reasoning is not finished.
 
 The sentences are tied to the first change, in the reply that makes it, because that is an act the LLM can catch itself at. "Before carrying something out" names no such act, and the LLM can start changing files without having said anything.
 

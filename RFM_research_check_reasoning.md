@@ -1,5 +1,5 @@
 # RFM: Research Check, Reasoning
-`v1.1.0` // `module_reasoning` // [living]
+`v1.1.1` // `module_reasoning` // [living]
 
 ---
 
@@ -32,9 +32,9 @@ How does a document's reasoning stay current with what is known outside it?
 
 **The gap:** the pieces exist apart: naming what would break a belief, looking again from time to time, checking against sources. Nothing reads a reasoning document's beliefs by what would break them and brings what it finds back to the people who hold the reasoning, to think it through again.
 
-## The Options Considered
+## The Other Answers Explored
 
-*No Options Considered at this time.*
+*No Other Answers Explored at this time.*
 
 ## The Chosen Direction and Why
 

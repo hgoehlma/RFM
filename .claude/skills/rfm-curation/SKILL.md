@@ -15,9 +15,9 @@ A document holds only what is true now. Earlier versions are in the project's hi
 
 **The Landscape.** What already exists and why each approach falls short for this problem. It distinguishes and does not choose. A row stays while someone hearing the problem would still reach for it, so the Landscape is seldom cut.
 
-**The Options Considered.** Solutions to this Problem that were tried, or worked through seriously enough that the reasons they lost took real work to find, each with the failure that ruled it out. Not design choices made in passing, not alternatives dismissed in a sentence. Empty when there were none. An option stays while someone might try it again and the reason it lost still holds.
+**The Other Answers Explored.** Answers to this document's Problem as a whole, that we weighed as answers, each with the failure that ruled it out. An alternative to one decision inside the direction stays in that decision's entry, with the reason it lost. Approaches set aside on sight belong to the Landscape. Empty when there were none. An option stays while someone might try it again and the reason it lost still holds.
 
-**The Chosen Direction and Why.** Why this direction over the others. No how, no restated option. When the direction is replaced, the old one moves to the Options Considered if someone might reach for it again. Otherwise it goes.
+**The Chosen Direction and Why.** Why this direction over the others. No how, no restated option. When the direction is replaced, the old one moves to the Other Answers Explored if someone might reach for it again. Otherwise it goes.
 
 **The Boundaries.** What the work does not cover. Not a constraint on decisions, not space nobody has designed yet. A boundary stays while it still marks what the work does not cover.
 

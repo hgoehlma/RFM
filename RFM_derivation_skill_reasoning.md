@@ -1,5 +1,5 @@
 # RFM: Derivation Skill, Reasoning
-`v1.1.0` // `module_reasoning` // [living]
+`v1.1.1` // `module_reasoning` // [living]
 
 ---
 
@@ -31,7 +31,7 @@ What exists for checking that a derived text carries what its source commits to,
 
 **The gap:** nothing reads a finished derivative against its sources in both directions, in a context free of the session that wrote it, and against the version it replaces, for derivatives that cannot be run.
 
-## The Options Considered
+## The Other Answers Explored
 
 **A prompt the human enters at the start of each derivation.** The prompt sets the LLM to render for the whole session and names the acts of partnership it sets aside. Rejected because a prompt entered once loses its hold over a long session, and its reason for coming from the human's turn no longer exists: the always-on instructions already separate thinking something through from carrying it out, and carrying out does nothing beyond what was agreed.
 

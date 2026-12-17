@@ -37,9 +37,9 @@ You were in the conversation. The person who reads this document later was not: 
 
 **The Landscape.** What already exists and why each approach falls short for this problem. It distinguishes and does not choose.
 
-**The Options Considered.** Solutions to this Problem that were tried, or worked through seriously enough that the reasons they lost took real work to find, each with the failure that ruled it out. Not design choices made in passing, not alternatives dismissed in a sentence. Empty when there were none.
+**The Other Answers Explored.** Answers to this document's Problem as a whole, that we weighed as answers, each with the failure that ruled it out. An alternative to one decision inside the direction stays in that decision's entry, with the reason it lost. Approaches set aside on sight belong to the Landscape. Empty when there were none.
 
-**The Chosen Direction and Why.** Why this direction over the others. No how, no restated option. When the direction is replaced, the old one moves to the Options Considered if someone might reach for it again.
+**The Chosen Direction and Why.** Why this direction over the others. No how, no restated option. When the direction is replaced, the old one moves to the Other Answers Explored if someone might reach for it again.
 
 **The Boundaries.** What the work does not cover. Not a constraint on decisions, not space nobody has designed yet.
 
@@ -71,12 +71,12 @@ Go back to the Problem and the Assumptions and ask whether the research sharpene
 
 **IDs.** Assumptions, Open Questions and Hard Lessons carry `AS-`, `OQ-` or `HL-` followed by a word or two from the entry's content in capitals, such as `AS-ATTENTION`. Never a number. Use an ID only inside the document that declares it, and sparingly. When a retitle leaves the ID unreadable, change the ID and every use of it in the document.
 
-**Sections,** in this order: The Problem, The Assumptions, The Landscape, The Options Considered, The Chosen Direction and Why, The Boundaries, The Open Questions, The Hard Lessons.
+**Sections,** in this order: The Problem, The Assumptions, The Landscape, The Other Answers Explored, The Chosen Direction and Why, The Boundaries, The Open Questions, The Hard Lessons.
 
 - Problem: plain prose. A bold subheading only for a second argument that is structurally distinct.
 - Assumptions: `**[AS-XXXX] -**` bold claim, body in the same paragraph, ending on the break condition. Hyphen after the ID.
 - Landscape: one sentence naming the question it answers; a table, Approach | What it does | Why it's insufficient; a closing paragraph opened with **The gap:**.
-- Options Considered: `**X**` bold title, a sentence on what the option was, then "Rejected because" and the failure. No IDs, no numbering.
+- Other Answers Explored: `**X**` bold title, a sentence on what the option was, then "Rejected because" and the failure. No IDs, no numbering.
 - Chosen Direction: `**Why X**` or `**Why X over Y**` bold subheading, prose body. No IDs, no numbering.
 - Boundaries: `**Not X.**` bold lead phrase, prose in the same paragraph. No IDs, no numbering.
 - Open Questions: `**[OQ-XXXX] Title of the question.**` bold line, body as a separate paragraph.

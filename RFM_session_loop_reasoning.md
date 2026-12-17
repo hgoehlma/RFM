@@ -1,5 +1,5 @@
 # RFM: Session Loop, Reasoning
-`v1.2.0` // `module_reasoning` // [living]
+`v1.3.0` // `module_reasoning` // [living]
 
 ---
 
@@ -32,21 +32,15 @@ How is work usually carried from one sitting to the next?
 
 **The gap:** none of these keeps decisions in the documents, writes a short fresh note pointing to them, and holds a high bar on what gets carried.
 
-## The Options Considered
+## The Other Answers Explored
 
-**Every line of the note saying who decided it or which check confirmed it.** It would protect against a summary turning "discussed" into "decided". Rejected because it makes the note a record of who did what, read back first at every open.
-
-**A cap on the number of carried items.** Rejected because it counts the pile and does not shrink it: the list fills to the cap and stays there.
-
-**The close reporting each step's work in the conversation.** Rejected because the close becomes an audit of itself, and its length hides what actually landed.
-
-**The repository status shown in the first reply.** Rejected because it is needed only at the close, and in the first reply it is noise before the work begins.
-
-**Separate reasoning for the open, the close and the note.** Rejected because they do one job together, and split apart, each one gets built to guard the others.
-
-**A working agreements template seeded with agreements from RFM's own work.** It would give every project a starting set. Rejected because the seeded agreements would be read every session as the project's own while coming from another project, and nobody removes an agreement that looks settled.
+**A session file and a rules file, read at every open.** At each close the LLM writes a session file with an account of the session and a register of the items carried forward. Standing rules for the LLM sit in a separate rules file that changes rarely, and the open reads both before any work. Rejected because both files cast the LLM as a tool under supervision. The rules are orders to it, and an account of the last session, read first, sets a tone of record-keeping before the work begins. A model with such text in its context takes up that way of working.
 
 ## The Chosen Direction and Why
+
+**Why the open, the close and the note are reasoned together**
+
+They do one job together. Reasoned apart, each one gets built to guard the others.
 
 **Why decisions go into the documents before the note is written**
 
@@ -60,11 +54,11 @@ It says where we are, what we agreed to do next, what is left hanging and why, a
 
 **Why the old note is read before the new one is written**
 
-A fresh note can lose what the old one held. So the old note is read first, and each item still open in it is either carried, in its own words, or dropped aloud, under the bar below. Nothing leaves silently. Where it matters, the note says plainly what was decided and what was only discussed.
+A fresh note can lose what the old one held. So the old note is read first, and each item still open in it is either carried, in its own words, or dropped aloud, under the bar below. Nothing leaves silently. Where it matters, the note says plainly what was decided and what was only discussed. Marking every line with who decided it or which check confirmed it would guard against the same slide, but it would make the note a record of who did what, read back first at every open.
 
 **Why the carry bar is high**
 
-An item is carried only if we will pick it up next session, or if it is certain to become due at a moment we can name. Everything else is dropped, and said so aloud. At every close each carried item meets the bar again, and the default is to drop it. Writing an item down is cheap and feels responsible, while reading it costs every session after, so without that test an item that got in once rides along forever. An item a document already holds is not carried, because the next session finds it there.
+An item is carried only if we will pick it up next session, or if it is certain to become due at a moment we can name. Everything else is dropped, and said so aloud. At every close each carried item meets the bar again, and the default is to drop it. Writing an item down is cheap and feels responsible, while reading it costs every session after, so without that test an item that got in once rides along forever. An item a document already holds is not carried, because the next session finds it there. A cap on the number of carried items would count the pile without shrinking it: the list fills to the cap and stays there.
 
 **Why the look back leans to changing nothing**
 
@@ -88,7 +82,7 @@ A working agreement reads "When X, do Y", with its reason in a sentence. Y can f
 
 Working agreements stay out of the project instructions. Those hold RFM's own text, the same in every project, and a project's agreement written into them would fork it.
 
-The file belongs to its project and starts empty; the close creates it at the first agreement. In RFM's own project, an agreement found while working on RFM goes into this file if it holds only for that work. If every project needs it, it goes into the carrier where its moment happens.
+The file belongs to its project and starts empty; the close creates it at the first agreement. Seeding it with agreements from RFM's own work would give every project a starting set, but the project would read them every session as its own, and nobody removes an agreement that looks settled. In RFM's own project, an agreement found while working on RFM goes into this file if it holds only for that work. If every project needs it, it goes into the carrier where its moment happens.
 
 **Why the open runs at the start of every session**
 
@@ -110,7 +104,7 @@ A session ends before the app compacts it. Compaction replaces the earlier conve
 
 **Why versions and the commit stay, lightly**
 
-Versions show a later reader what changed, and the commit keeps this session's work apart from what was there before. At the close the changed files are named in a sentence, the numbers and a commit message are proposed, and both happen once we agree on them. The commit is made and not pushed. Pushing publishes under the human's name, so the human does it, outside the session. Where the project has a published copy, the close says that the commit is not in it yet, because an unpushed commit leaves that copy behind with nothing to show it.
+Versions show a later reader what changed, and the commit keeps this session's work apart from what was there before. For that, the repository's state is noted at the open and not shown, because in the first reply it is noise before the work begins. At the close the changed files are named in a sentence, the numbers and a commit message are proposed, and both happen once we agree on them. A report of each step's work would make the close an audit of itself, and its length would hide what landed. The commit is made and not pushed. Pushing publishes under the human's name, so the human does it, outside the session. Where the project has a published copy, the close says that the commit is not in it yet, because an unpushed commit leaves that copy behind with nothing to show it.
 
 ## The Boundaries
 

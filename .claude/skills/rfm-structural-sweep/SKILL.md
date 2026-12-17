@@ -26,7 +26,7 @@ Read the findings against what the document is for, and judge each finding befor
 >
 > Say first, in a sentence or two, whether the document holds: whether someone using it could rely on it as it stands. Then report only what would change something for someone using it.
 >
-> This review asks where content sits, not how it reads. If the document uses the reasoning sections (The Problem, The Assumptions, The Landscape, The Options Considered, The Chosen Direction and Why, The Boundaries, The Open Questions, The Hard Lessons) and one is missing or out of order, report that first. If it has another layout, take each part's job from what the document says its parts hold.
+> This review asks where content sits, not how it reads. If the document uses the reasoning sections (The Problem, The Assumptions, The Landscape, The Other Answers Explored, The Chosen Direction and Why, The Boundaries, The Open Questions, The Hard Lessons) and one is missing or out of order, report that first. If it has another layout, take each part's job from what the document says its parts hold.
 >
 > Level:
 > - Procedure, named steps or a format in a document that holds reasons. It belongs in the operational document.
@@ -39,8 +39,12 @@ Read the findings against what the document is for, and judge each finding befor
 > - An assumption carries implementation detail.
 > - The Landscape starts choosing.
 > - An option restates the chosen direction, or does not say why it was rejected.
+> - An option answers one decision inside the direction instead of the Problem. It belongs in that decision's entry.
+> - A Chosen Direction entry argues against another answer to the Problem that the Other Answers Explored do not hold.
 > - A Chosen Direction entry says how, or restates an option.
 > - A boundary that constrains decisions, which makes it an assumption, or that covers space nobody has designed yet, which makes it an open question.
+>
+> An alternative to one decision, rejected inside its Chosen Direction entry, is not a misplaced option.
 >
 > Form, in any layout:
 > - An item filed under another item of a different scope.
@@ -48,5 +52,6 @@ Read the findings against what the document is for, and judge each finding befor
 > - An entry carrying several claims under a title that covers only some of them.
 > - A section holding options, cases or detail that need a place of their own. Length alone is not a finding.
 > - Two entries or sections carrying one argument in different words, including a closing summary that restates the body.
+> - An entry that explains again a reason the document already explains, where it only needed to use it. Several entries using one reason, each for its own decision, is not a finding.
 >
 > Return your verdict, then each finding: the text quoted, its section, where it belongs and why. If you found nothing, say what you read. Do not call the document clean: a pass that found nothing and a sound document look the same from the result.

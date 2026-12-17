@@ -1,5 +1,5 @@
 # RFM: Drafting Skill, Reasoning
-`v1.1.1` // `module_reasoning` // [living]
+`v1.2.0` // `module_reasoning` // [living]
 
 ---
 
@@ -29,13 +29,11 @@ What helps a writer get text right at the moment of writing?
 
 **The gap:** none of these sits inside the act of writing and checks the draft against the failures that occur there without turning the check into a report.
 
-## The Options Considered
+## The Other Answers Explored
 
 **Separate skills for before drafting, after drafting and after a Landscape.** Rejected because the three moments fall inside one act, often one turn: three skills would each depend on the same weak trigger, and three descriptions of one act sound alike, which lowers the chance the right one loads.
 
 **Moving the skill into the always-on text.** Rejected because the skill holds formats and tests that a turn without drafting does not need, and the always-on text holds only what is acted on wherever it is read.
-
-**Printing the check in the reply, one question at a time.** It would show that the check ran. Rejected because it turns the reply into an audit of the draft, and the human reads the record of checking instead of the draft.
 
 ## The Chosen Direction and Why
 
@@ -55,7 +53,7 @@ Every part of the skill is needed while content is being written, or just after,
 
 **Why the check shows in the draft, not in the reply**
 
-The check exists to improve the draft, so its result is the draft after the fixes. Where a fix changes what we shaped together, the reply says so in a sentence, because the draft then differs from what both of us built up. A check that did not run leaves the failures in the draft, where reading it shows them.
+The check exists to improve the draft, so its result is the draft after the fixes. Printed in the reply, the check would show that it ran, and the human would read it in place of the draft. Where a fix changes what we shaped together, the reply says so in a sentence, because the draft then differs from what both of us built up. A check that did not run leaves the failures in the draft, where reading it shows them.
 
 **Why a revision shows the old text beside the new**
 

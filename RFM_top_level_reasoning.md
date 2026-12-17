@@ -1,5 +1,5 @@
 # Reasoning-First Methodology
-`v1.2.0` // `top_level_reasoning` // [living]
+`v1.3.0` // `top_level_reasoning` // [living]
 
 ---
 
@@ -45,7 +45,7 @@ What exists that keeps the reasoning behind a piece of work, worked through by t
 
 **The gap:** each approach keeps a part of the reasoning: the purpose and the decisions, the context for the next step, the LLM's inference during one task, the answers it gathers from the human before it plans, one decision, sometimes with the condition for revisiting it, or the discussion as it went. None keeps the assumptions, the rejected options, the condition under which each would stop holding and the failures that could happen again together in one document, current as the work changes, as the source a later reader and a model both work from. Where an LLM takes part, it drafts and the human reviews, and a document is checked by reading it, not by deriving from it.
 
-## The Options Considered
+## The Other Answers Explored
 
 **Working the reasoning out in long sessions with an LLM, without documents.** The human and the LLM think the work through in conversation, and the reasoning is kept nowhere else. Rejected because the reasoning lasts only as long as the session. A new session starts without it, and in a long one the early turns fade or are summarized away as the context fills.
 
@@ -73,7 +73,7 @@ The Assumptions keep the beliefs the direction rests on, each with the condition
 
 The Landscape keeps what already existed and why each approach fell short, so nobody rebuilds what exists or reaches again for what does not fit.
 
-The Options Considered keep the solutions worked through and dropped, each with the failure that ruled it out, so nobody spends that work again.
+The Other Answers Explored keep the answers to the Problem that were weighed and dropped, each with the failure that ruled it out, so nobody spends that work again. An approach set aside on sight stays in the Landscape. An alternative to one decision inside the direction stays with that decision, where someone about to change it reads why it lost. An answer to the Problem that appears in neither the Landscape nor the Other Answers Explored was not weighed.
 
 The Chosen Direction and Why keeps the reasons this direction was chosen, so a reader can test each of them.
 
@@ -85,7 +85,7 @@ The Hard Lessons keep what the work learned the hard way: a failure that happene
 
 A decision at any level, from the methodology as a whole down to a single module, rests on the same things: a gap, the beliefs it depends on, what already exists, the options weighed, and the reasons one of them was chosen. So every reasoning document has the same sections, and a reader who has learned one can find their way in any other.
 
-Each section works from the ones before it. The Assumptions and the Landscape state what the work starts from: what we believe, and what already exists. The Options Considered are answers to the Problem, weighed against both, and the Chosen Direction is the one we chose. The Boundaries, the Open Questions and the Hard Lessons are written against that direction: where it stops, what it does not yet know, and what can still go wrong in it. So a new reasoning document is worked through in this order, from the Problem on. A thought that belongs to a later section often comes up early, and waits in a note until that section is reached. Once the document exists, a change starts in the section it concerns, and the sections that work from it are read again.
+Each section works from the ones before it. The Assumptions and the Landscape state what the work starts from: what we believe, and what already exists. The Other Answers Explored are answers to the Problem, weighed against both, and the Chosen Direction is the one we chose. The Boundaries, the Open Questions and the Hard Lessons are written against that direction: where it stops, what it does not yet know, and what can still go wrong in it. So a new reasoning document is worked through in this order, from the Problem on. A thought that belongs to a later section often comes up early, and waits in a note until that section is reached. Once the document exists, a change starts in the section it concerns, and the sections that work from it are read again.
 
 The entries take the same shape too. An entry that other parts of its document refer to carries a name of a word or two from its content, never a number. When an entry leaves, the numbers after it shift and every reference to them goes wrong. A name stays with its entry. A section with nothing in it keeps its heading and says it is empty, because a missing or blank section cannot be told apart from one nobody thought about.
 
@@ -111,7 +111,7 @@ Projects differ in domain and size, and a crowded folder is a problem for only s
 
 **Why each document is curated to how things stand now**
 
-A reasoning document says how things stand now. When a reason changes, it is revised where it stands. What no longer holds is taken out, because a reason that has stopped holding still reads as true to someone who was not there. If someone might reach for it again, it moves to the Options Considered.
+A reasoning document says how things stand now. When a reason changes, it is revised where it stands. What no longer holds is taken out, because a reason that has stopped holding still reads as true to someone who was not there. If someone might reach for it again, the reason it lost stays: in the Other Answers Explored when it was an answer to the Problem, and in the entry that replaced it when it was one decision inside the direction.
 
 A document can stop serving its reader in two ways. One that only grows turns into a record of the discussion, and the reasons for how things stand are spread across it. One that is opened only when something forces it falls behind the work and stops being true.
 

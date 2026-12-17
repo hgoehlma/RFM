@@ -1,5 +1,5 @@
 # RFM: File-Write Skill, Reasoning
-`v1.0.0` // `module_reasoning` // [living]
+`v1.1.0` // `module_reasoning` // [living]
 
 ---
 
@@ -27,13 +27,10 @@ How does someone making a change to a file usually know it landed?
 |---|---|---|
 | The tool's success message | Reports that the call ran | Says nothing about what the file holds. |
 | Version control | Shows every change since the version last saved | Comes after the work, and not every folder is under version control. |
-| A hook after each write | Runs a check outside the model | Can check a file, but cannot have the writer show the human what the file now holds. |
 
 **The gap:** none of these has the writer read the file at the moment of the write and show the human what it now holds.
 
-## The Options Considered
-
-**Printing the output of every check:** the raw read-back, a count of zero em dashes, a search showing the old text is gone, the header quoted unchanged. It would make a skipped check visible. Rejected because it fills the reply with proof that steps ran and found nothing, and the human reads the record of checking instead of the change.
+## The Other Answers Explored
 
 **The steps as a line in the always-on text.** It would be in context at every write. Rejected because it would be paid for on every turn, including turns with no write.
 
@@ -45,7 +42,7 @@ How does someone making a change to a file usually know it landed?
 
 Writing to a file is carrying out. We agreed on the work, and a partner who made a change shows it. So the reply shows the changed lines as they now stand on disk. Producing them takes reading the file, which is what catches a write that did not land. For a large write, the reply shows the key lines: the opening of each changed section, or a search for phrases only the new text contains.
 
-A check that finds nothing stays out of the reply. A check that finds something is mentioned with what it found: an em dash, old text still present, lines that do not match what was meant.
+A check that finds nothing stays out of the reply. Printing every check would make a skipped one visible, but the reply would fill with proof that steps ran, and the human would read that in place of the change. A check that finds something is mentioned with what it found: an em dash, old text still present, lines that do not match what was meant.
 
 **Why the checks before the write**
 

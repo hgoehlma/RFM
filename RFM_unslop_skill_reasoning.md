@@ -1,5 +1,5 @@
 # RFM: Unslop Skill, Reasoning
-`v1.0.1` // `module_reasoning` // [living]
+`v1.0.2` // `module_reasoning` // [living]
 
 ---
 
@@ -36,7 +36,7 @@ What exists for keeping LLM patterns out of text?
 
 **The gap:** nothing acts while the writer produces text in a session, on everything written, and aims at what stands between the reader and the reasoning rather than at sounding human.
 
-## The Options Considered
+## The Other Answers Explored
 
 **The patterns in the always-on text.** It stays in context for the whole session, so the list would always be in view. Rejected because about ten patterns with their signals would roughly double the always-on text and take attention from the posture lines on every turn, and because a list in context does not stop it being dropped a few replies after it arrives.
 

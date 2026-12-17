@@ -1,5 +1,5 @@
 # RFM: Rename Skill, Reasoning
-`v1.0.0` // `module_reasoning` // [living]
+`v1.1.0` // `module_reasoning` // [living]
 
 ---
 
@@ -31,21 +31,15 @@ What helps carry a change in a name, a meaning or a status through a set of pros
 
 **The gap:** every approach handles the exact word or the explicit link, and single-sourcing avoids repeating a definition. None catches a passage that still uses a word in a meaning it no longer has, or still treats something as open that has been resolved. That takes reading the passage.
 
-## The Options Considered
+## The Other Answers Explored
 
-**Showing the search in the reply:** the search patterns, the raw output and, after the fixes, a count of the remaining hits. It would force the search to happen. Rejected because it turns the reply into an audit: the human reads the record of searching instead of what changed, and the skill is written for someone who has to be convinced the work was done.
-
-**A separate agent running the search.** Rejected because the agent does not know what changed, and what to search for comes from the change.
-
-**This skill also covering an edit that changes what one document says about another.** Rejected because nothing is renamed in such an edit, so there is no word to search for. Not restating a fact kept elsewhere belongs to drafting, and checking documents against each other to the cross-document sweep. Two skills described for the same moment would also compete for the load.
-
-**A pointer to this skill in the always-on text.** Rejected because the always-on text holds only what is acted on wherever it is read, and most turns change no name, meaning or status.
+*No Other Answers Explored at this time.*
 
 ## The Chosen Direction and Why
 
 **Why the search comes before the change**
 
-The search shows how far the change reaches. Run before the change, it gives the scope of the work: which documents the change reaches and what each one needs. The LLM states that scope once, in plain sentences, by document and by what changes there, before carrying the change out. At that point we can still leave something out. Afterwards, the fixes show in the documents. The scope cannot be stated without the search, and that is what brings the search about. A scope given as patterns, raw output or counts has turned back into the audit.
+The search shows how far the change reaches. The LLM making the change runs the search, because what to search for comes from the change, and a separate agent would not know what changed. Run before the change, it gives the scope of the work: which documents the change reaches and what each one needs. The LLM states that scope once, in plain sentences, by document and by what changes there, before carrying the change out. At that point we can still leave something out. Afterwards, the fixes show in the documents. The scope cannot be stated without the search, and that is what brings the search about. A scope given as patterns, raw output or counts has turned back into the audit.
 
 **Why the search list goes beyond the old name**
 
@@ -57,7 +51,7 @@ A redefined or resolved thing keeps its word, so a search line cannot show wheth
 
 **Why there are two ways in**
 
-The trigger is weak. The change has to be recognized as a rename, a redefinition or a resolution, and a missed load leaves no trace. The skill's description names the moment in those words. The file-write skill is in front of the LLM at every write, and it loads this skill before a write that renames, redefines, moves, retires or resolves something. That reaches the change at the write that makes it, even when the description did not prompt the load.
+The trigger is weak. The change has to be recognized as a rename, a redefinition or a resolution, and a missed load leaves no trace. The skill's description names the moment in those words. The file-write skill is in front of the LLM at every write, and it loads this skill before a write that renames, redefines, moves, retires or resolves something. That reaches the change at the write that makes it, even when the description did not prompt the load. A pointer to this skill in the always-on instructions would add a third way in, but those instructions hold only what is acted on wherever they are read, and most turns change no name, meaning or status.
 
 ## The Boundaries
 
@@ -66,6 +60,8 @@ The trigger is weak. The change has to be recognized as a rename, a redefinition
 **Not a new term's first definition.** Checking that a new word agrees with how the set already uses it happens while drafting.
 
 **Not what happens to an entry a change leaves empty.** The skill brings it up with what the LLM would do, and we decide with the curation skill.
+
+**Not an edit that changes what one document says about another.** Nothing is renamed in such an edit, so there is no word to search for. Not restating a fact kept elsewhere belongs to drafting, and checking documents against each other belongs to the cross-document sweep. A skill described for the same moment as those would compete with them for the load.
 
 **Not stale references left by earlier changes.** Those are a question about the whole set, for the sweeps.
 

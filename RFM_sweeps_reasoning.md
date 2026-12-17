@@ -1,5 +1,5 @@
 # RFM: Sweeps, Reasoning
-`v1.1.0` // `module_reasoning` // [living]
+`v1.2.0` // `module_reasoning` // [living]
 
 ---
 
@@ -31,7 +31,7 @@ How does a finished document get read for failures its writer cannot see?
 
 **The gap:** nothing pairs a reader who has only the document with a judge who knows what the document is for, and has the judge give its reason on each finding where the human can see it.
 
-## The Options Considered
+## The Other Answers Explored
 
 **A sweep prompt pasted into a fresh conversation.** The reader has only the document and the prompt, and it finds failures. Rejected because the findings come back in another conversation, away from the LLM that knows what the document is for, so nobody judges them before the human has to sort them.
 
@@ -59,7 +59,7 @@ A sweep judges one document, all of it, because a section nobody changed can be 
 
 **Why a structural sweep**
 
-It judges where content sits. A missing or misplaced section is reported first, because every other placement finding assumes the sections are right. The same argument made twice in one document is its question, not the cross-document sweep's: both passages sit in one document, so the question is where the argument belongs.
+It judges where content sits. A missing or misplaced section is reported first, because every other placement finding assumes the sections are right. The same argument made twice in one document is its question, not the cross-document sweep's: both passages sit in one document, so the question is where the argument belongs. Several entries can use one shared reason, each for its own decision. That is not duplication: giving each reason where it is used asks for it. The shared reason is explained once, and an entry that explains it again repeats it.
 
 **Why a language sweep**
 

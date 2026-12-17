@@ -327,6 +327,11 @@ SEGMENT = re.compile(r"\|\||&&|[;|\n]")
 REDIRECT = re.compile(r"(?:&|\d)?>>?\|?\s*([^\s;&|<>]+)")
 INTERPRETERS = ("python", "python3", "node", "ruby")
 UPDATE_SCRIPT = "rfm_update.py"  # the update is the human's to start
+# Words that can stand before a command in a piece of a loop or a condition.
+SHELL_KEYWORDS = ("do", "then", "else", "elif", "if", "while", "until", "!", "time", "{", "(")
+ASSIGNMENT = re.compile(r"^[A-Za-z_][A-Za-z0-9_]*=")
+# A target the shell fills in only when it runs: a variable, a command substitution.
+UNKNOWN_TARGET = re.compile(r"(?:^|/)\$\w|\$[({]|`")
 
 
 def guarded_names():
@@ -337,17 +342,31 @@ def guarded_names():
 
 
 def shell_targets(command, cwd):
-    targets = [m.group(1) for m in REDIRECT.finditer(command)
+    targets = [m.group(1).strip("'\"") for m in REDIRECT.finditer(command)
                if not m.group(1).startswith("&")]
     scripted = updating = False
+    unknown = []
     for seg in SEGMENT.split(command):
         try:
             toks = shlex.split(seg)
         except ValueError:
             toks = seg.split()
+        while toks and (toks[0] in SHELL_KEYWORDS or ASSIGNMENT.match(toks[0])):
+            toks = toks[1:]
         if not toks:
             continue
         name, args = os.path.basename(toks[0]), toks[1:]
+        if name in ("xargs", "find"):
+            # sed -i or perl -i run through xargs or find -exec: the files come from elsewhere.
+            start = 0
+            if name == "find":
+                execs = [i for i, t in enumerate(args) if t in ("-exec", "-execdir")]
+                start = execs[0] + 1 if execs else len(args)
+            inner = [i for i, t in enumerate(args)
+                     if i >= start and os.path.basename(t) in ("sed", "perl")]
+            if inner and any(a.startswith("-i") or a == "--in-place" for a in args[inner[0] + 1:]):
+                unknown.append(seg.strip())
+            continue
         plain = [a for a in args if not a.startswith("-")]
         if name == UPDATE_SCRIPT or (name in INTERPRETERS and plain
                                      and os.path.basename(plain[0]) == UPDATE_SCRIPT):
@@ -370,27 +389,31 @@ def shell_targets(command, cwd):
                 targets += [os.path.join(dest, os.path.basename(s)) for s in sources]
         elif name in INTERPRETERS:
             scripted = True
-    hits = [t for t in targets if guarded(resolve(t, cwd))]
+    unknown += [t for t in targets if UNKNOWN_TARGET.search(t)]
+    hits = [t for t in targets if t not in unknown and guarded(resolve(t, cwd))]
     named = []
     if scripted:
         # The hook sees a script's text, not what it does, so naming a guarded file is enough.
         named = [n for n in guarded_names() if n in command and n not in hits]
-    return hits, named, updating
+    return hits, named, unknown, updating
 
 
 def shell_check(data):
     command = data.get("tool_input", {}).get("command", "")
-    hits, named, updating = shell_targets(command, data.get("cwd", PROJECT))
+    hits, named, unknown, updating = shell_targets(command, data.get("cwd", PROJECT))
     if updating:
         sys.stderr.write(
             "Stopped: this command runs the update script, and the update is the human's to "
             "start. Tell the human to run it: in a terminal in the project's top folder as "
             "python3 .rfm/rfm_update.py, or in Claude Code as ! python3 .rfm/rfm_update.py\n")
         return 2
-    if not hits and not named:
+    if not hits and not named and not unknown:
         return 0
     if hits:
         first = f"Stopped: this command writes to {', '.join(hits)}. "
+    elif unknown:
+        first = (f"Stopped: this command writes to a file the shell fills in only when it runs "
+                 f"({', '.join(unknown)}), so the hook cannot tell which file the command writes. ")
     else:
         first = (f"Stopped: this command runs a script that names {', '.join(named)}, and the "
                  "hook cannot tell whether the script writes. A guarded file is read with a "
