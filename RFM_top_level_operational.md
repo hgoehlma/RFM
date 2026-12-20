@@ -1,5 +1,5 @@
 # RFM: Top Level, Operational
-`v1.2.0` // `top_level_operational` // [living]
+`v1.3.0` // `top_level_operational` // [living]
 
 ---
 
@@ -12,7 +12,7 @@ Write for a reader who was not there and may not be able to ask.
 - State a belief plainly. Do not qualify it for a challenger; an assumption's break condition already says when it would be wrong. A qualification that says how firmly something is believed stays.
 - Name an outside source the way people will recognize it, rarely, and say in the document's own words what it contributes. Never give it the apparatus of a paper.
 - Put content where that reader will look for it: the level and the section whose job it fits.
-- Write only what stays true while it stands. No history, and no state that planned work is about to change; that belongs in the plan.
+- Write only what stays true while it stands. No history, and no state that planned work is about to change; that belongs in the plan of work.
 - A figure that could change while the reasons stay the same, such as a threshold, a limit or a size, goes in the operational document. The reasoning document says what it measures and why that matters.
 - Name the things rather than count them. A count goes wrong when what it counts changes.
 - Name the parties by the kind of text. A text the LLM acts from says "you" to the LLM, "I" for the human and "we" for both, and does not say "the human". A prompt that starts a subagent says "you" to the subagent and opens by saying that the human and the LLM agreed its task. A reasoning document says "the LLM" and "the human", and "we" for what both do. A reasoning or operational document says "practitioner" where it speaks of the person in relation to RFM or a project. An operational document gives its instructions as imperatives to whoever carries them out. Where it speaks about the two parties, it names the human "the human" and says "we" for what both do. "Session" names the conversation and its context and is never the one acting.
@@ -34,7 +34,7 @@ An operational document is written the same way. It gives the what, and leaves t
 
 **The Boundaries.** What the work does not cover. Not a constraint on decisions, not space nobody has designed yet. A boundary stays while it still marks what the work does not cover.
 
-**The Open Questions.** Unknowns whose answer would change the reasoning. A deferred decision belongs in the plan. A question stays while it is still unknown. One whose answer would change nothing goes.
+**The Open Questions.** Unknowns whose answer would change the reasoning. A deferred decision belongs in the plan of work. A question stays while it is still unknown. One whose answer would change nothing goes.
 
 **The Hard Lessons.** A failure that happened, can still happen and that nothing has fixed: what fails and why, not when it happened. A failure only foreseen is an assumption if the direction depends on it not happening, and an open question if nobody knows whether it happens. Where a change can fix the failure now, we make the change and write no lesson. A lesson stays while its failure can still happen.
 
@@ -45,10 +45,32 @@ An operational document is written the same way. It gives the what, and leaves t
 
 ## The project's map
 
-- Keep the map in its own file, `[project]_map.md`, with a tree that shows each document's parent.
-- For a file that is neither a source nor a derivative, say in the map what the file is and that a change to it is made there.
+- Keep the map in its own file, `[project]_map.md`, with a tree of the project's sources and derivatives.
+- Give each level its own place in the tree, named "Top level" or "[Name] module". Put the level's reasoning and operational documents in it side by side, then its derivatives, then its child modules. A derivative that draws on several levels goes in the lowest of them. Put the glossary in the top level, beside the top-level documents.
+- List each file that is neither a source nor a derivative, such as the plan of work, outside the tree: what the file is and where a change to it is made.
+- In the operational document that specifies a step, name the files the step reads or writes when it runs.
 - Refer to documents by filename, and keep filenames unique across the project.
 - Keep the project's documents in the project's top folder. Group them into folders only once we have agreed to; the folders do not have to follow the tree.
+
+```text
+Top level
+├─ [project]_top_level_reasoning.md
+├─ [project]_top_level_operational.md
+├─ [project]_glossary.md
+│
+├─ Import module
+│  ├─ [project]_import_reasoning.md
+│  ├─ [project]_import_operational.md
+│  └─ import_records.py
+│
+└─ Reporting module
+   ├─ [project]_reporting_reasoning.md
+   └─ quarterly_review.pptx
+
+Other files
+- [project]_plan.md: the plan of work. The human and the LLM change it directly.
+- sales_2026.xlsx: an export from the sales system. A change is made there, and the file is exported again.
+```
 
 ## IDs
 

@@ -1,5 +1,5 @@
 # RFM: Sweeps, Reasoning
-`v1.2.0` // `module_reasoning` // [living]
+`v1.2.1` // `module_reasoning` // [living]
 
 ---
 
@@ -73,7 +73,7 @@ Its main question is the swap: a sentence that no longer reads right with the hu
 
 Some texts ask the LLM for something its training pulls against, such as holding a position when the human sounds sure. For those, the sweep asks whether the text says what the request is for. A bare rule, such as "do not agree without a reason", is followed in the cases it names and dropped in the ones it does not. When the text says what the rule is for, the LLM can act on it in a case nobody wrote down.
 
-These questions apply where a passage speaks of how the human and the LLM work together. In a project that uses RFM, that is mostly the working agreements and any prompt or skill the project derives; the reasoning behind a garden plan rarely speaks of the partnership. Elsewhere the questions find nothing, and we expect them to take little from the rest of the reading. Wording written for someone who will check it, a hedge or a defending citation, shows in any text, and the sweep already asks about it.
+These questions apply where a passage speaks of how the human and the LLM work together. In a project that uses RFM, that is mostly the working agreements and any prompt or skill the project derives; the reasoning behind a garden design rarely speaks of the partnership. Elsewhere the questions find nothing, and we expect them to take little from the rest of the reading. Wording written for someone who will check it, a hedge or a defending citation, shows in any text, and the sweep already asks about it.
 
 **Why a cross-document sweep**
 

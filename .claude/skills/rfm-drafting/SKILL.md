@@ -15,7 +15,7 @@ You were in the conversation. The person who reads this document later was not: 
 - State a belief plainly. Do not qualify it for a challenger; an assumption's break condition already says when it would be wrong. A qualification that says how firmly something is believed stays.
 - Name an outside source the way people will recognize it, rarely, and say in the document's own words what it contributes. Never give it the apparatus of a paper.
 - Put content where the reader will look for it: the level and the section whose job it fits.
-- Write only what stays true while it stands. No history, and no state that planned work is about to change; that belongs in the plan.
+- Write only what stays true while it stands. No history, and no state that planned work is about to change; that belongs in the plan of work.
 - A figure that could change while the reasons stay the same, such as a threshold, a limit or a size, goes in the operational document. The reasoning document says what it measures and why that matters.
 - Name the things rather than count them. A count goes wrong when what it counts changes.
 - Name the parties by the kind of text. A text the LLM acts from says "you" to the LLM, "I" for the human and "we" for both, and does not say "the human". A reasoning document says "the LLM" and "the human", and "we" for what both do. A reasoning or operational document says "practitioner" where it speaks of the person in relation to RFM or a project. An operational document gives its instructions as imperatives to whoever carries them out. Where it speaks about the two parties, it names the human "the human" and says "we" for what both do. "Session" names the conversation and its context and is never the one acting.
@@ -43,7 +43,7 @@ You were in the conversation. The person who reads this document later was not: 
 
 **The Boundaries.** What the work does not cover. Not a constraint on decisions, not space nobody has designed yet.
 
-**The Open Questions.** Unknowns whose answer would change the reasoning. A deferred decision belongs in the plan.
+**The Open Questions.** Unknowns whose answer would change the reasoning. A deferred decision belongs in the plan of work.
 
 **The Hard Lessons.** A failure that happened, can still happen, and that nothing has fixed: what fails and why, not when it happened. A failure only foreseen is not a lesson: if the direction depends on it not happening, it is an assumption with its break condition; if nobody knows whether it happens, it is an open question. Where a change can fix the failure now, make the change and write no lesson.
 

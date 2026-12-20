@@ -10,7 +10,7 @@ If you have ever joined a project and had no idea why anything was built the way
 
 ## What RFM does
 
-Before any work is created, you think it through. For this, RFM works with an LLM as a partner. Jointly you start by writing down the why, your intentions, in a reasoning document. The actual result of your project - a slide deck or plan or software code - is created later.
+Before any work is created, you think it through. For this, RFM works with an LLM as a partner. Jointly you start by writing down the why, your intentions, in a reasoning document. The actual result of your project - a slide deck or report or software code - is created later.
 
 This reasoning document has sections - like assumptions and what would break them, boundaries, but also open questions. It is essential that this document is honest. It does not defend, but describes what you think, so anyone can challenge it. It is a "living" document as it changes when conditions change or assumptions break. The reasoning documents retain the same section structure at every level, from the whole project down to each of its parts. You can compare it with a country map and a street map. They differ in resolution but they follow the same navigational rules and they still connect to each other.
 

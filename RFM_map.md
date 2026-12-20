@@ -1,30 +1,23 @@
 # RFM: Map
 
-Where each RFM document sits in the hierarchy, what it is, and whether it goes into a practitioner's project. A document's version is in its header. `README.md` is the entry point for someone deciding whether RFM is worth reading.
+Where each RFM file sits, what it is, and whether it goes into a practitioner's project. A document's version is in its header. `README.md` is the entry point for someone deciding whether RFM is worth reading.
 
 ## Hierarchy
 
-A document's sources are its position in this tree, read upward.
+Read upward from a file to find the documents it comes from.
 
 ```text
-RFM
-├─ RFM_map.md
+Top level
 ├─ RFM_top_level_reasoning.md
 ├─ RFM_top_level_operational.md
 ├─ RFM_glossary.md
-├─ RFM_human_guide.md
-├─ README.md
-├─ RFM_setup_guide.md
-├─ examples/
 │
 └─ Carriers module
    ├─ RFM_carriers_reasoning.md
    ├─ RFM_carriers_operational.md
-   ├─ RFM_behaviors.md
-   ├─ RFM_carrier_types.md
    ├─ rfm_write_hook.py
-   ├─ settings.json
-   ├─ hooks.json
+   ├─ rfm_update.py
+   ├─ RFM_human_guide.md
    │
    ├─ Always-on module
    │  ├─ RFM_always_on_reasoning.md
@@ -79,30 +72,33 @@ RFM
       └─ rfm-rename
 ```
 
+## Other files
+
+- `RFM_map.md`: this map. Changes are made here.
+- `README.md`: first contact for someone new to RFM. The human writes it.
+- `RFM_setup_guide.md`: how a newcomer's first session is set up and where each file sits. Changes are made here.
+- `RFM_behaviors.md`: the inventory of the behaviors RFM wants and what carries each. The carriers operational document works from it. Changes are made here.
+- `RFM_carrier_types.md`: the toolbox of ways to bring a behavior about, gone back to when a model or an app changes. Changes are made here.
+- `settings.json`: Claude Code's settings. RFM's entries, which turn the app's memory off and register the hook, follow the carriers operational document. Any other entry is changed here.
+- `hooks.json`: Codex's hook settings. RFM's entry, which registers the hook, follows the carriers operational document. Any other entry is changed here.
+- `RFM_handover.md`: the handover note. The human and the LLM write it at the close and read it at the open.
+- `RFM_working_agreements.md`: how the human and the LLM work together in this partnership and setting, apart from the work itself, such as how the two share a kind of task, or a peculiarity of where the project is stored. They change at the close, in the look back.
+- `examples/`: projects that used RFM, written in an earlier form of it. They are kept as they were.
+
 ## What goes into a project
 
-These go into a practitioner's project. Everything else in the tree stays in RFM's public repository.
+These go into a practitioner's project. Everything else stays in RFM's public repository.
 
 | File | What it is |
 |---|---|
 | `AGENTS.md` | The always-on instructions, sent in every session. Codex reads this file directly. |
 | `CLAUDE.md` | Holds only `@AGENTS.md`, so Claude Code loads the same text. |
 | The `rfm-` skills | The skills the LLM or the human loads at their moments. One real copy in `.claude/skills/`, linked from `.agents/skills/`. |
-| `rfm_write_hook.py` | In `.rfm/hooks/`, where Claude Code and Codex both run it. Stops text going into a document before it has been shown. Derived from the carriers operational document; change it there first. |
-| `settings.json` | In `.claude/`. Registers the hook and turns the app's memory off. Changes are made here. |
-| `hooks.json` | In `.codex/`. Registers the hook for Codex. It finds the script by searching upward, so it works when Codex is opened on a subfolder. After a change, Codex skips the hook until it is approved again. |
+| `rfm_write_hook.py` | In `.rfm/hooks/`, where Claude Code and Codex both run it. Stops text going into a document before it has been shown. |
+| `rfm_update.py` | In `.rfm/`. The human runs it to bring in RFM's current files. |
+| `settings.json` | In `.claude/`. RFM's entries are merged with the project's own. |
+| `hooks.json` | In `.codex/`. It finds the hook script by searching upward, so it works when Codex is opened on a subfolder. After a change, Codex skips the hook until it is approved again. |
 | `RFM_human_guide.md` | The human's side of the practice. |
 | `RFM_glossary.md` | Terms a reader could take the wrong way. |
 | `RFM_top_level_reasoning.md` | Why RFM is the way it is. |
 | `RFM_top_level_operational.md` | How documents are written: sections, formats, filenames and headers. |
-
-## What stays in the repository
-
-| File | What it is |
-|---|---|
-| `README.md` | First contact for someone new to RFM. |
-| `RFM_setup_guide.md` | How a newcomer's first session is set up and where each file sits. Changes are made here. |
-| `RFM_behaviors.md` | The inventory of behaviors RFM wants, the failures they counter and what carries each. Changes are made here. |
-| `RFM_carrier_types.md` | The toolbox of ways to bring a behavior about, gone back to when a model or an app changes. Changes are made here. |
-| Reasoning and operational documents below the top level | Why each carrier is the way it is, and how it runs. |
-| `examples/` | Projects that used RFM, written in an earlier form of it. |

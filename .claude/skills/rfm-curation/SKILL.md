@@ -21,7 +21,7 @@ A document holds only what is true now. Earlier versions are in the project's hi
 
 **The Boundaries.** What the work does not cover. Not a constraint on decisions, not space nobody has designed yet. A boundary stays while it still marks what the work does not cover.
 
-**The Open Questions.** Unknowns whose answer would change the reasoning. A deferred decision belongs in the plan. A question stays while it is still unknown. One whose answer would change nothing goes.
+**The Open Questions.** Unknowns whose answer would change the reasoning. A deferred decision belongs in the plan of work. A question stays while it is still unknown. One whose answer would change nothing goes.
 
 **The Hard Lessons.** A failure that happened, can still happen, and that nothing has fixed: what fails and why, not when it happened. A failure only foreseen is an assumption or an open question instead. Where a change can fix the failure now, we make the change and write no lesson. A lesson stays while its failure can still happen.
 

@@ -1,6 +1,6 @@
 ---
 name: rfm-derive
-description: "In an RFM session, load when we are about to produce a derivative from its sources, new or again in full, whether or not we say \"derive\": a skill, a prompt, code, a plan, a deck. Not for a focused edit. Without it you fill what the sources leave open and drop what they commit to, and the result reads as faithful to both of us."
+description: "In an RFM session, load when we are about to produce a derivative from its sources, new or again in full, whether or not we say \"derive\": a skill, a prompt, code, a deck. Not for a focused edit. Without it you fill what the sources leave open and drop what they commit to, and the result reads as faithful to both of us."
 ---
 
 # Deriving

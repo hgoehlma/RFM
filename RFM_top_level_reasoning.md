@@ -1,11 +1,11 @@
 # Reasoning-First Methodology
-`v1.3.0` // `top_level_reasoning` // [living]
+`v1.4.0` // `top_level_reasoning` // [living]
 
 ---
 
 ## The Problem
 
-The reasoning behind a piece of work rarely outlasts it. While the work is under way, the people doing it know what the work is for, what they assumed, which alternatives they weighed and why one of them was chosen. Afterwards only the result remains: the code, the plan, the decision. Whoever comes to it later, a newcomer or the same person months on, reconstructs the reasons or guesses them.
+The reasoning behind a piece of work rarely outlasts it. While the work is under way, the people doing it know what the work is for, what they assumed, which alternatives they weighed and why one of them was chosen. Afterwards only the result remains: the code, the deck, the decision. Whoever comes to it later, a newcomer or the same person months on, reconstructs the reasons or guesses them.
 
 With an LLM, the reasoning is skipped as well as lost. Effort goes into giving the model the right context, and the reasoning in that context is taken as worked through. The model is given the work to carry out and not the thinking, so a doubt it could raise about an assumption, or an option it could bring, never reaches the reasoning. Where a reason was never written down, the model acts on a guess as confidently as on a decision. The more it acts on its own, the further a guess travels before anyone sees it.
 
@@ -15,7 +15,7 @@ What is missing is the reasoning itself: worked through by the human and the LLM
 
 **[AS-GIVEN] - A model has only what it is given.** It knows the work only through its context: its instructions, the documents read into it and the turns of the conversation. What the people who did the work knew and never wrote down does not reach it. When a model derives from the documents, or in a later session where the human has forgotten or someone else has taken over, nobody who remembers is there to ask. So the reasoning has to be written down where a model and a later reader can both read it. This breaks if a model can reliably reach what the people who were there knew without it being written down.
 
-**[AS-RESULT] - A result cannot hold the reasoning behind it.** The code, the plan or the decision shows what was chosen. The rejected options, the assumptions it rests on and the conditions under which it would be wrong leave no trace in it. Notes kept with a result, such as comments or commit messages, carry pieces of the reasoning at the places where the result changed. Nobody gathers those pieces or keeps them current. So the reasoning is kept in its own document, apart from the result, as its source. This breaks if a later reader can reconstruct the rejected options and the assumptions from the result and the notes around it.
+**[AS-RESULT] - A result cannot hold the reasoning behind it.** The code, the deck or the decision shows what was chosen. The rejected options, the assumptions it rests on and the conditions under which it would be wrong leave no trace in it. Notes kept with a result, such as comments or commit messages, carry pieces of the reasoning at the places where the result changed. Nobody gathers those pieces or keeps them current. So the reasoning is kept in its own document, apart from the result, as its source. This breaks if a later reader can reconstruct the rejected options and the assumptions from the result and the notes around it.
 
 **[AS-DERIVE] - The source documents can be complete enough for a model to derive from them alone.** The reasoning documents, any operational documents beside them and the glossary can say everything a derivative needs. A model holding only them can then produce it without guessing at anything that would change what the derivative says or does. Where they fall short, deriving from them alone shows it where the deriver notices it has to write something they do not say, and marks the place. A gap it fills from its own knowledge without noticing stays hidden. This breaks when we see that a derivative is wrong, and neither of us can write down why.
 
@@ -57,7 +57,7 @@ What exists that keeps the reasoning behind a piece of work, worked through by t
 
 An LLM can take part in the work at two points. While the reasoning is worked out, the human and the LLM think it through together. The human brings the project and, ideally, knowledge of its domain. The LLM brings options and objections the human had not weighed. Together they work out why the work is done this way and not another: what it is for, what it rests on and why one option wins, and each says where the other's argument is weak. The LLM drafts quickly, so writing the reasoning down costs little enough that the documents get written and kept current.
 
-Once the reasoning is written down, the LLM derives from it: code, plans, prompts, further documents. It works from the documents alone. Where they are silent, it has to write something and can mark the place. A gap in the reasoning then shows where a derivative needed something the documents do not say.
+Once the reasoning is written down, the LLM derives from it: code, prompts, decks, further documents. It works from the documents alone. Where they are silent, it has to write something and can mark the place. A gap in the reasoning then shows where a derivative needed something the documents do not say.
 
 Both of us are pulled toward a tool and its supervisor. The LLM is pulled by its training, in the ways [AS-TOOL] names. The human is pulled toward accepting what reads well, and toward giving instructions when checking feels like more work. Each pull feeds the other.
 
@@ -108,6 +108,10 @@ Folders could not replace the tree. Some files have to sit where a tool loads th
 A hierarchy changes as the work does. Moving a document to another module changes one place in the map. With folders that follow the tree, the file moves too, and whatever points to its path breaks.
 
 Projects differ in domain and size, and a crowded folder is a problem for only some of them. RFM sets filenames and formats because the LLM writes and checks documents against them. Nothing depends on which folder a document sits in, so a required layout would make every project pay for what only some need. A project with a crowded folder groups its files however suits it, without matching the tree. Documents refer to each other by filename, which stays the same wherever a file sits.
+
+**Why the map's tree shows only what derives from what**
+
+A reader opens the tree with one of two questions: which documents a file comes from, or which files have to follow when a document changes. Each level of the work, the top level or a module, appears in the tree under its own name and holds the level's reasoning and operational documents side by side. The operational document does not derive from the reasoning document, because the human and the LLM write both as sources. A level's derivatives sit with its documents, because they come from them. A derivative that draws on several levels sits with the lowest of them, because from there all the documents it comes from lie above it. A project also holds files that are neither sources nor derivatives, such as the plan of work, the handover note, an outside document copied in, records the human and the LLM keep up to date in sessions, a snapshot or an output. None of them is produced from the sources, and nothing has to follow when they change. Placed in the tree, they would look like derivatives, and a reader would search for sources they don't have. So the map lists them outside the tree, each with what it is and where a change to it is made. The files a step reads when it runs are part of that step's interface, so the operational document that specifies the step names them.
 
 **Why each document is curated to how things stand now**
 
@@ -214,6 +218,10 @@ It is not known how short the pressure-mode log can be and still carry the retur
 **[OQ-PAIRS] How several pairs share one project.**
 
 A team works on a project as several pairs, each a human and an LLM, each on its own module, all reading the same map and the documents above them. At the close of each session, the human and the LLM write the handover note fresh, so two pairs closing on the same day overwrite each other's note. Whether the working agreements are shared across the team or kept by each pair is open too. One human working in two sessions at once can manage it this way. At the start of the extra session, the human and the LLM say that it is an extra session. There they edit only files nobody is working on in the main session, leave the handover note alone at the close, and write an account of what they did. In the main session, the human and the LLM take that account into the handover note. Whether that holds for several pairs is not known.
+
+**[OQ-SIBLINGS] Where a derivative goes that draws on two sibling modules.**
+
+Neither sibling lies above the other, so reading upward from either misses the other. One answer places the derivative in their shared parent, where reading upward reaches neither, and the map names both modules beside the tree. The other treats such a derivative as a sign that what it draws on belongs in the parent, the way content two documents need belongs at a level above both. Which answer holds is not known until a project has such a derivative.
 
 **[OQ-ENVIRONMENT] How much the app's own wording works against the carriers.**
 

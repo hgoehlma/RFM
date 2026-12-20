@@ -1,5 +1,5 @@
 # RFM: Sweeps, Operational
-`v1.2.0` // `module_operational` // [living]
+`v1.2.1` // `module_operational` // [living]
 
 ---
 
@@ -90,7 +90,7 @@ Return: "your verdict, the term list, then each finding". Finding form: the text
 
 Launch: also send the path of the place where the project tracks work still to do, or "none". Do not choose which other documents the subagent reads. When the derivation skill calls the sweep, also send the source files the derivation named, in the paragraph that starts "Sources named by the derivation"; leave that paragraph out otherwise. If the derivative was produced again in full rather than edited, also send the path of the version being replaced.
 
-Opening: after the sentence naming the sections or the whole document, add "Plan: [path, or "none"]." Replace the last paragraph with "Say first, in a sentence or two, whether the document holds against the others: whether someone using the documents could rely on them as they stand. Then report only what would change something for someone using the documents."
+Opening: after the sentence naming the sections or the whole document, add "Plan of work: [path, or "none"]." Replace the last paragraph with "Say first, in a sentence or two, whether the document holds against the others: whether someone using the documents could rely on them as they stand. Then report only what would change something for someone using the documents."
 
 When it returns: also look at the list of documents read for one that should have been there.
 
@@ -108,7 +108,7 @@ When it returns: also look at the list of documents read for one that should hav
 > - One place: a fact, reason, rule or definition kept here and in another document. Say which copy should hold it. The other goes. A list naming the members of a set another document keeps is the same failure.
 > - Parent and child: a parent still carrying reasoning its child now owns, or a child restating its parent's reasoning or redefining its terms.
 > - Agreement: this document and another saying opposite things about the same thing.
-> - Lifespan, only when a plan was given: a statement, note or placeholder that work the plan has scheduled will make false or redundant. It belongs in the plan.
+> - Lifespan, only when a plan of work was given: a statement, note or placeholder that work the plan of work has scheduled will make false or redundant. It belongs in the plan of work.
 > - Loss, only when a replaced version was given: something the replaced version has that this document lacks or says differently.
 
 Return: "your verdict and the documents you read, then each finding". Finding form: both passages quoted, each with its document and section, which document should change and why. Replace the shared return's last sentence with "Do not call the documents clean: a pass that found nothing and sound documents look the same from the result."

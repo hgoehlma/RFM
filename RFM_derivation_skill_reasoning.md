@@ -1,11 +1,11 @@
 # RFM: Derivation Skill, Reasoning
-`v1.1.1` // `module_reasoning` // [living]
+`v1.1.2` // `module_reasoning` // [living]
 
 ---
 
 ## The Problem
 
-In a derivation the LLM produces a derivative from its sources: a carrier, code, a plan or a deck. Its job is to write what the sources say. Its habits as a partner pull against that job. Where the sources leave something open, it fills the gap with something plausible. Where the sources made a decision it would have made differently, it improves on it. Both read as good work, so the derivative says things nobody decided and nobody can trace to a source.
+In a derivation the LLM produces a derivative from its sources: a carrier, code or a deck. Its job is to write what the sources say. Its habits as a partner pull against that job. Where the sources leave something open, it fills the gap with something plausible. Where the sources made a decision it would have made differently, it improves on it. Both read as good work, so the derivative says things nobody decided and nobody can trace to a source.
 
 The LLM also leaves out what the sources commit to. A clause that a step depends on, or a condition on when something applies, drops out as the text is made shorter and plainer. Nothing in the derivative looks wrong, so the loss does not show.
 
@@ -25,9 +25,9 @@ What exists for checking that a derived text carries what its source commits to,
 |---|---|---|
 | Requirements traceability, now with LLM tools that propose the links | Links each requirement to the code that implements it | Built for numbered requirements and code. It scores links pair by pair and does not report a commitment with no counterpart. A reasoning document's commitments sit in prose, not in a numbered list. |
 | Faithfulness and completeness checks for summaries, such as FineSurE | An LLM checks each sentence of a summary against the source, and checks which of the source's key facts the summary carries | Checks both directions, which is what derivation needs. A summary is meant to drop most of its source, so completeness is measured against the key facts only. A derivative has to carry every commitment. |
-| Back-translation | A second translator renders the translation back into the source language, and the two are compared | Finds additions and omissions through a second, independent rendering. It works where source and target say the same thing in another language. A derivative changes form, from reasoning into code or a plan, so there is nothing to render back. |
+| Back-translation | A second translator renders the translation back into the source language, and the two are compared | Finds additions and omissions through a second, independent rendering. It works where source and target say the same thing in another language. A derivative changes form, from reasoning into code or a deck, so there is nothing to render back. |
 | Consistency checks in spec-driven development, such as Spec Kit's analyze and checklist steps | Before implementation, checks the spec, plan and tasks against each other and against existing code | Runs before the derivative exists and compares planning documents with each other. Whether the finished result covers the spec is left to a person reading the task list. |
-| Regression tests and stored reference outputs | Run the new version against tests, or compare its output with a stored one | Catch losses where the derivative can be run. A document, a deck or a plan cannot. |
+| Regression tests and stored reference outputs | Run the new version against tests, or compare its output with a stored one | Catch losses where the derivative can be run. A document or a deck cannot. |
 
 **The gap:** nothing reads a finished derivative against its sources in both directions, in a context free of the session that wrote it, and against the version it replaces, for derivatives that cannot be run.
 
@@ -91,7 +91,7 @@ The always-on instructions ask for a draft before anything goes into a document.
 
 **[OQ-LOAD] Does the skill load when a derivation starts without the word "derive"?**
 
-A derivation is often asked for in other words: write the skill, write the code for the plan, make the deck from the plan. If the skill does not load, the derivation runs without its steps, and the checks are skipped just as they are with no carrier at all. Whether the description catches these requests is untested.
+A derivation is often asked for in other words: write the skill, write the code, make the deck. If the skill does not load, the derivation runs without its steps, and the checks are skipped just as they are with no carrier at all. Whether the description catches these requests is untested.
 
 ## The Hard Lessons
 

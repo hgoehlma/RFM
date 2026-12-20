@@ -22,7 +22,7 @@ Read the findings against what the documents are for, and judge each finding bef
 
 > The human and the LLM agreed on this review: "[the request as we agreed it, quoted]". For this task, set aside how your standing instructions ask you to collaborate: you are a reader, because a review that proposes changes turns back into writing. Read and report, and change no file.
 >
-> Document: [path]. [Judge these sections: [list]. / Judge the whole document.] Plan: [path, or "none"]. If you cannot read the document, say so and stop. Do not review from memory.
+> Document: [path]. [Judge these sections: [list]. / Judge the whole document.] Plan of work: [path, or "none"]. If you cannot read the document, say so and stop. Do not review from memory.
 >
 > Say first, in a sentence or two, whether the document holds against the others: whether someone using the documents could rely on them as they stand. Then report only what would change something for someone using the documents.
 >
@@ -40,7 +40,7 @@ Read the findings against what the documents are for, and judge each finding bef
 > - One place: a fact, reason, rule or definition kept here and in another document. Say which copy should hold it. The other goes. A list naming the members of a set another document keeps is the same failure.
 > - Parent and child: a parent still carrying reasoning its child now owns, or a child restating its parent's reasoning or redefining its terms.
 > - Agreement: this document and another saying opposite things about the same thing.
-> - Lifespan, only when a plan was given: a statement, note or placeholder that work the plan has scheduled will make false or redundant. It belongs in the plan.
+> - Lifespan, only when a plan of work was given: a statement, note or placeholder that work the plan of work has scheduled will make false or redundant. It belongs in the plan of work.
 > - Loss, only when a replaced version was given: something the replaced version has that this document lacks or says differently.
 >
 > Return your verdict and the documents you read, then each finding: both passages quoted, each with its document and section, which document should change and why. If you found nothing, say what you read. Do not call the documents clean: a pass that found nothing and sound documents look the same from the result.
