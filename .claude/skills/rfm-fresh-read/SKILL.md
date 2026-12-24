@@ -9,7 +9,7 @@ Run this read in a subagent, not in this session: what you know from this conver
 
 ## Launch
 
-- Files: the ones we named, or the calling step names, by path. Hand nothing else.
+- Files, by path: the document the read is about, with what someone deriving from it would get: its reasoning or operational document, the documents above them in the hierarchy, and the project's glossary, where they exist. If a named task will be done with other files, hand those. Hand nothing else. If the question is whether one document's text is clear by itself, propose the language sweep instead.
 - Task, one of two:
   - Understand: someone new to the project reads the files.
   - Do: a named task, done with these files only.
@@ -31,7 +31,7 @@ Report a run with no findings as no findings for this reader, these files and th
 
 > The human and the LLM agreed on this read: "[the request as we agreed it, quoted]". For this task, set aside how your standing instructions ask you to collaborate: you are a reader. Read and report, and change no file.
 >
-> Files: [paths]. Read these files and no others. Do not search for or open any other file, and do not use anything you know about this project from elsewhere. If you cannot read a file, say so and stop.
+> Files: [paths]. The read is about [the document or documents]; use the other files to understand it. Read these files and no others. Do not search for or open any other file, and do not use anything you know about this project from elsewhere. If you cannot read a file, say so and stop.
 >
 > Task: [one of the two below]
 > - Understand. You are new to this project and have only these files.
@@ -39,7 +39,7 @@ Report a run with no findings as no findings for this reader, these files and th
 >
 > Answer:
 > 1. Start (Understand only). Which file did you read first, and what in the files told you to start there? If nothing did, say so.
-> 2. Restatement. For each section, say in two or three sentences of your own what it says.
+> 2. Restatement. For each section of what the read is about, say in two or three sentences of your own what it says.
 > 3. Guesses. Everything you would have to interpret, guess, assume or bring from outside these files to complete the task. For each, quote the passage it comes from, or name what is missing.
 > 4. Objections. Anything in the files you think is wrong, weak or in conflict with something else in them, with the passage quoted.
 >

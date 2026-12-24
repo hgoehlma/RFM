@@ -1,5 +1,5 @@
 # Reasoning-First Methodology
-`v1.4.0` // `top_level_reasoning` // [living]
+`v1.5.0` // `top_level_reasoning` // [living]
 
 ---
 
@@ -83,9 +83,9 @@ The Open Questions keep what is not known and would change the reasoning if answ
 
 The Hard Lessons keep what the work learned the hard way: a failure that happened, can still happen, and that nothing has fixed, so nobody makes it again. A failure that is only foreseen is not a lesson. If the direction depends on it not happening, it is an assumption with its break condition. If nobody knows whether it happens, it is an open question.
 
-A decision at any level, from the methodology as a whole down to a single module, rests on the same things: a gap, the beliefs it depends on, what already exists, the options weighed, and the reasons one of them was chosen. So every reasoning document has the same sections, and a reader who has learned one can find their way in any other.
+A decision at any level, from the methodology as a whole down to a single module, rests on the same things: a gap, the beliefs it depends on, what already exists, the answers weighed, and the reasons one of them was chosen. So every reasoning document has the same sections, and a reader who has learned one can find their way in any other.
 
-Each section works from the ones before it. The Assumptions and the Landscape state what the work starts from: what we believe, and what already exists. The Other Answers Explored are answers to the Problem, weighed against both, and the Chosen Direction is the one we chose. The Boundaries, the Open Questions and the Hard Lessons are written against that direction: where it stops, what it does not yet know, and what can still go wrong in it. So a new reasoning document is worked through in this order, from the Problem on. A thought that belongs to a later section often comes up early, and waits in a note until that section is reached. Once the document exists, a change starts in the section it concerns, and the sections that work from it are read again.
+Each section works from the ones before it. The Assumptions and the Landscape state what the work starts from: what we believe, and what already exists. The Other Answers Explored are answers to the Problem, weighed against both, and the Chosen Direction is the one we chose. The Boundaries, the Open Questions and the Hard Lessons are written against that direction: where it stops, what it does not yet know, and what can still go wrong in it. So working through a new reasoning document in this order, from the Problem on, helps the thinking and saves going back. A thought that belongs to a later section often comes up early, and can be written there straight away. Before we rely on the document, it is read from the Problem on, because what was written early may not fit what we settled later. Once the document exists, a change starts in the section it concerns, and the sections that work from it are read again.
 
 The entries take the same shape too. An entry that other parts of its document refer to carries a name of a word or two from its content, never a number. When an entry leaves, the numbers after it shift and every reference to them goes wrong. A name stays with its entry. A section with nothing in it keeps its heading and says it is empty, because a missing or blank section cannot be told apart from one nobody thought about.
 

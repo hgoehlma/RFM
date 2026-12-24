@@ -39,7 +39,7 @@ You were in the conversation. The person who reads this document later was not: 
 
 **The Other Answers Explored.** Answers to this document's Problem as a whole, that we weighed as answers, each with the failure that ruled it out. An alternative to one decision inside the direction stays in that decision's entry, with the reason it lost. Approaches set aside on sight belong to the Landscape. Empty when there were none.
 
-**The Chosen Direction and Why.** Why this direction over the others. No how, no restated option. When the direction is replaced, the old one moves to the Other Answers Explored if someone might reach for it again.
+**The Chosen Direction and Why.** Why this direction over the others. No how, no other answer restated. When the direction is replaced, the old one moves to the Other Answers Explored if someone might reach for it again.
 
 **The Boundaries.** What the work does not cover. Not a constraint on decisions, not space nobody has designed yet.
 
@@ -76,7 +76,7 @@ Go back to the Problem and the Assumptions and ask whether the research sharpene
 - Problem: plain prose. A bold subheading only for a second argument that is structurally distinct.
 - Assumptions: `**[AS-XXXX] -**` bold claim, body in the same paragraph, ending on the break condition. Hyphen after the ID.
 - Landscape: one sentence naming the question it answers; a table, Approach | What it does | Why it's insufficient; a closing paragraph opened with **The gap:**.
-- Other Answers Explored: `**X**` bold title, a sentence on what the option was, then "Rejected because" and the failure. No IDs, no numbering.
+- Other Answers Explored: `**X**` bold title, a sentence on what the answer was, then "Rejected because" and the failure. No IDs, no numbering.
 - Chosen Direction: `**Why X**` or `**Why X over Y**` bold subheading, prose body. No IDs, no numbering.
 - Boundaries: `**Not X.**` bold lead phrase, prose in the same paragraph. No IDs, no numbering.
 - Open Questions: `**[OQ-XXXX] Title of the question.**` bold line, body as a separate paragraph.

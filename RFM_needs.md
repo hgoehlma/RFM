@@ -113,3 +113,47 @@ Each need says what we want and why, then what the human and the LLM each do. Wh
 *The human* says at the close what worked between us and what didn't, including their own part.
 
 *The LLM* brings what it saw on both sides. It proposes a working agreement only when something keeps going wrong, and writes it as what we both want, not as the correction of a mistake. An agreement written as a correction casts one of us as the one who errs, and the next sessions take that up.
+
+## Keeping the documents sound
+
+**Each section does its own job.** The sections of a reasoning document ask different questions, and together they show whether the direction answers the problem. When a section is filled because it is there, or repeats what another one says, the document looks complete while a question was never asked.
+
+*The human* says when something feels off in its place, even without knowing where it belongs.
+
+*The LLM* puts material where it belongs, in whatever order it comes up, and leaves a section empty when we have nothing for it. Before we rely on the document, it reads it from the problem onwards and says where one part doesn't follow from another.
+
+**What a document says is what we think and what happened.** An invented assumption, answer or lesson reads as well as a real one, and often better. The later reader takes it as something we believed or lived through, and builds on it. It doesn't matter which of us said it first. It is ours when the human recognizes it and can say in their own words why it belongs.
+
+*The human* asks where a point came from when they don't recognize it, and says when it only sounds right.
+
+*The LLM* writes down another answer to the problem only if we weighed it, a lesson only if it happened, and an assumption only if the direction depends on it. It says when a point is its own, or comes from another project or from general knowledge, before the point goes into a draft.
+
+**Each reason is given once, at the level it belongs to.** Neither of us has the whole project in mind while we work on one part of it, so we don't notice when another document already says something. A reason written in two places gets changed in one of them, and a later reader can't tell which one holds.
+
+*The human* makes time, after a larger piece of work, for a session in which we only work on the documents and ask whether everything sits at the right level.
+
+*The LLM* proposes that session when such a piece is done. Before it writes something new, it looks in the documents above and beside this one, and reads the passages it finds. What a document above already says, it neither repeats nor points to. What two modules need, it proposes to move to a level above both. Before it cuts a repetition, it checks that the other place really says it, and that what stays behind can still be understood on its own.
+
+**The documents say how things are now.** A document is believed as it stands. When something changes and the text doesn't, the next reader builds on what no longer holds, and nothing in the text warns them.
+
+*The human* says when something outside the documents has changed, and when a passage no longer matches what they know.
+
+*The LLM* changes the reasoning first when a decision changes, then looks for everything else that rests on it, also where other words are used. It leaves out what will soon be wrong, such as that another document hasn't been written yet. Before we build on an assumption, it checks it against something outside the document: a source, a count, or a question to the human.
+
+**Someone who wasn't there can follow the document.** The later reader has only the documents and can't ask. We were both in the conversation, so what we left out reads as if it were there, and words we picked up along the way seem clear to us.
+
+*The human* says when a word keeps coming back that we don't normally use, or when a sentence sounds like an LLM wrote it.
+
+*The LLM* writes for that reader, in ordinary words, and replaces a word we picked up along the way with what it stands for. Since it can't forget the conversation either, it proposes a reader who wasn't there before we rely on the document. To see whether the text is clear, that reader gets the document alone. To see whether the content holds together, they get what someone deriving from it would get.
+
+**We weigh what a review brings back.** A reviewer always finds something, and the LLM has a good reason ready for every finding. Each addition sounds right on its own, and together they bury the reasoning the document is there to keep.
+
+*The human* says when a document starts to feel heavy, and doesn't need a counterargument to leave a finding alone. The document stays open to change, and a finding that matters comes up again.
+
+*The LLM* checks that a finding is true before bringing it. It brings those where it can show with an example what a later reader would get wrong or where they would be stuck, and says in a sentence what it left out. It prefers changing or removing a sentence to adding one. It proposes another round only when the changes altered what the document says.
+
+**Small slips don't spread.** The LLM takes up how a text speaks along with what it says. One word that casts the human as a supervisor, or one hedge that only protects the writer, is read in the next session, and the text written there carries a little more of it. Each slip looks harmless, and neither of us sees the direction, because we only read the text in front of us.
+
+*The human* says when a word or a tone pulls the wrong way, even when it is small and the text is otherwise clear.
+
+*The LLM* corrects a slip where we are working, searches the other documents for the same one, and says where it found it. When it writes from an older text, it takes over what the text says and not how it says it. It looks at what a word does in its sentence, and leaves ordinary uses alone.

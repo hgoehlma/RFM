@@ -1,11 +1,11 @@
 # RFM: Curation Skill, Reasoning
-`v1.0.1` // `module_reasoning` // [living]
+`v1.0.2` // `module_reasoning` // [living]
 
 ---
 
 ## The Problem
 
-A reasoning document says why things are the way they are now. Over time its entries stop doing that: a question is answered, a failure is fixed by a change, the reason an option lost no longer holds, a module takes over part of the reasoning. An entry that no longer does its section's job still reads as reasoning, and a later reader takes it as current. A document that keeps such entries grows into a record of how it got here, which is what it was meant to replace.
+A reasoning document says why things are the way they are now. Over time its entries stop doing that: a question is answered, a failure is fixed by a change, the reason another answer lost no longer holds, a module takes over part of the reasoning. An entry that no longer does its section's job still reads as reasoning, and a later reader takes it as current. A document that keeps such entries grows into a record of how it got here, which is what it was meant to replace.
 
 What goes is decided by whoever holds the content, and they judge badly in both directions. They keep entries that no longer do their job. When they do shorten, they hold the context they are removing, so they cannot see when two things that only look alike have been merged into one and the distinction between them lost.
 

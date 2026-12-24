@@ -58,6 +58,16 @@ What helps is noticing the relief and asking yourself whether the answer resolve
 
 ---
 
+**When you start a reasoning document and don't know where**
+
+The sections are in front of you, and you have something to say about several of them at once. Usually you already know what you want to build and would like to get to it. So the direction is the easiest to write, and the problem seems too obvious to spend time on.
+
+A direction that is written first looks decided. The problem then gets described so that it fits, and the assumptions become the ones the direction happens to need. The document reads well, and nobody has asked whether it answers the right question.
+
+What helps, above all in your first documents, is to follow the sections in their order, starting with the problem. The later ones build on what you found in the earlier ones, so you go back less often. When a thought comes up that belongs somewhere else, just say it. The LLM puts it where it belongs, and you go on where you were. Once you know what each section is for, you will move between them more freely. Before you rely on the document, go through it together once more, starting from the problem.
+
+---
+
 **When the document has to be right**
 
 You start a section and it feels as if whatever goes in has to be complete and correct, because it will be read later, because it is called a document. You hesitate, rework a sentence, or wait for the LLM to give you the finished version.

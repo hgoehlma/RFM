@@ -1,5 +1,5 @@
 # RFM: Top Level, Operational
-`v1.3.0` // `top_level_operational` // [living]
+`v1.3.1` // `top_level_operational` // [living]
 
 ---
 
@@ -28,9 +28,9 @@ An operational document is written the same way. It gives the what, and leaves t
 
 **The Landscape.** What already exists and why each approach falls short for this problem. It distinguishes and does not choose. A row stays while someone hearing the problem would still reach for it, so the Landscape is seldom cut.
 
-**The Other Answers Explored.** Answers to this document's Problem as a whole, that we weighed as answers, each with the failure that ruled it out. An alternative to one decision inside the direction stays in that decision's entry, with the reason it lost. Approaches set aside on sight belong to the Landscape. Empty when there were none. An option stays while someone might try it again and the reason it lost still holds.
+**The Other Answers Explored.** Answers to this document's Problem as a whole, that we weighed as answers, each with the failure that ruled it out. An alternative to one decision inside the direction stays in that decision's entry, with the reason it lost. Approaches set aside on sight belong to the Landscape. Empty when there were none. An answer stays while someone might try it again and the reason it lost still holds.
 
-**The Chosen Direction and Why.** Why this direction over the others. No how, no restated option. When the direction is replaced, the old one moves to the Other Answers Explored if someone might reach for it again. Otherwise it goes.
+**The Chosen Direction and Why.** Why this direction over the others. No how, no other answer restated. When the direction is replaced, the old one moves to the Other Answers Explored if someone might reach for it again. Otherwise it goes.
 
 **The Boundaries.** What the work does not cover. Not a constraint on decisions, not space nobody has designed yet. A boundary stays while it still marks what the work does not cover.
 
@@ -83,7 +83,7 @@ Other files
 - Problem: plain prose. A bold subheading only for a second argument that is structurally distinct.
 - Assumptions: `**[AS-XXXX] -**` bold claim, body in the same paragraph, ending on the break condition. Hyphen after the ID.
 - Landscape: one sentence naming the question it answers; a table, Approach | What it does | Why it's insufficient; a closing paragraph opened with **The gap:**.
-- Other Answers Explored: `**X**` bold title, a sentence on what the option was, then "Rejected because" and the failure. No IDs, no numbering.
+- Other Answers Explored: `**X**` bold title, a sentence on what the answer was, then "Rejected because" and the failure. No IDs, no numbering.
 - Chosen Direction: `**Why X**` or `**Why X over Y**` bold subheading, prose body. No IDs, no numbering.
 - Boundaries: `**Not X.**` bold lead phrase, prose in the same paragraph. No IDs, no numbering.
 - Open Questions: `**[OQ-XXXX] Title of the question.**` bold line, body as a separate paragraph.

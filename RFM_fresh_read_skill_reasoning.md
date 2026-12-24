@@ -1,5 +1,5 @@
 # RFM: Fresh-Read Skill, Reasoning
-`v1.1.1` // `module_reasoning` // [living]
+`v1.2.0` // `module_reasoning` // [living]
 
 ---
 
@@ -45,6 +45,10 @@ What exists for finding where a document leaves gaps that a reader without the w
 **Why a separate context**
 
 The context of the session in which the documents were written fills the gaps the test looks for. A reader in that session reads past each gap as the writers do. So the read runs in a subagent that is handed only the files.
+
+**Why the reader gets the documents above as well**
+
+What a document's parents say applies to it without being repeated there. A reader handed the document alone reports gaps that the parents already fill, and we then weigh findings that aren't real. So the reader gets what someone deriving from the document would get: its reasoning and operational documents, the documents above them, and the project's glossary. It reports on the document the read is about and uses the others to understand it.
 
 **Why the reader lists every file it opened**
 

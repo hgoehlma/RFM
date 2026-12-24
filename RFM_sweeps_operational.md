@@ -1,5 +1,5 @@
 # RFM: Sweeps, Operational
-`v1.2.1` // `module_operational` // [living]
+`v1.2.2` // `module_operational` // [living]
 
 ---
 
@@ -44,13 +44,13 @@ Opening: replace "Judge these sections" with "Judge these sections against the w
 > - The Problem carries solution language, or detail from a sub-problem.
 > - An assumption carries implementation detail.
 > - The Landscape starts choosing.
-> - An option restates the chosen direction, or does not say why it was rejected.
-> - An option answers one decision inside the direction instead of the Problem. It belongs in that decision's entry.
+> - Another answer restates the chosen direction, or does not say why it was rejected.
+> - Another answer is about one decision inside the direction instead of the Problem. It belongs in that decision's entry.
 > - A Chosen Direction entry argues against another answer to the Problem that the Other Answers Explored do not hold.
-> - A Chosen Direction entry says how, or restates an option.
+> - A Chosen Direction entry says how, or restates another answer.
 > - A boundary that constrains decisions, which makes it an assumption, or that covers space nobody has designed yet, which makes it an open question.
 >
-> An alternative to one decision, rejected inside its Chosen Direction entry, is not a misplaced option.
+> An alternative to one decision, rejected inside its Chosen Direction entry, is not a misplaced answer.
 >
 > Form, in any layout:
 > - An item filed under another item of a different scope.
