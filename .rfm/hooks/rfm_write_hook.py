@@ -332,6 +332,14 @@ SHELL_KEYWORDS = ("do", "then", "else", "elif", "if", "while", "until", "!", "ti
 ASSIGNMENT = re.compile(r"^[A-Za-z_][A-Za-z0-9_]*=")
 # A target the shell fills in only when it runs: a variable, a command substitution.
 UNKNOWN_TARGET = re.compile(r"(?:^|/)\$\w|\$[({]|`")
+# The i of an in-place edit, alone or joined to options that take no value: perl -pi, sed -Ei.
+IN_PLACE = {"sed": re.compile(r"^-[aEnrsuz]*i"), "perl": re.compile(r"^-[aclnpsStTuUwWX0-9]*i")}
+# A perl option that takes the next argument as code, so that argument is not a file.
+PERL_CODE = re.compile(r"^-[acilnpsStTuUwWX0-9]*[eE]$")
+
+
+def in_place(name, args):
+    return any(IN_PLACE[name].match(a) or a == "--in-place" for a in args)
 
 
 def guarded_names():
@@ -364,7 +372,7 @@ def shell_targets(command, cwd):
                 start = execs[0] + 1 if execs else len(args)
             inner = [i for i, t in enumerate(args)
                      if i >= start and os.path.basename(t) in ("sed", "perl")]
-            if inner and any(a.startswith("-i") or a == "--in-place" for a in args[inner[0] + 1:]):
+            if inner and in_place(os.path.basename(args[inner[0]]), args[inner[0] + 1:]):
                 unknown.append(seg.strip())
             continue
         plain = [a for a in args if not a.startswith("-")]
@@ -373,8 +381,9 @@ def shell_targets(command, cwd):
             updating = True
         if name == "tee":
             targets += plain
-        elif name in ("sed", "perl") and any(a.startswith("-i") or a == "--in-place" for a in args):
-            targets += plain
+        elif name in IN_PLACE and in_place(name, args):
+            targets += [a for i, a in enumerate(args) if not a.startswith("-")
+                        and not (name == "perl" and i and PERL_CODE.match(args[i - 1]))]
         elif name in ("mv", "cp"):
             if "-t" in args and args.index("-t") + 1 < len(args):
                 dest = args[args.index("-t") + 1]

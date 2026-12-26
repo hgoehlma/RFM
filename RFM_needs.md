@@ -170,7 +170,7 @@ Each need says what we want and why, then what the human and the LLM each do. Wh
 
 *The human* gives the reason along with what they want, above all where someone could take it for a matter of taste.
 
-*The LLM* does what the document says where it can, and brings what it would do differently as a suggestion beside the result. Where it can't, it uses the reason to find what still serves the problem, and says what stood in the way and what it did instead.
+*The LLM* that derives does what the document says where it can, and brings what it would do differently as a suggestion beside the result. Where it can't, it uses the reason to find what still serves the problem, and says what stood in the way and what it did instead.
 
 **Deriving shows us what the documents leave open.** A reader can pass over a gap, but whoever derives has to put something there. The reasons in the documents are there to help with that. When the LLM fills a gap without saying so, though, we don't notice that a choice was made, and the document still lacks what the next person will need.
 
@@ -180,8 +180,8 @@ Each need says what we want and why, then what the human and the LLM each do. Wh
 
 *Both* settle the marks before the result counts as done. What we decide goes into the documents first, with its reason, and then into the result. What turns out not to matter stays out of the documents, unless the next one to derive would stop at it again.
 
-**We know what was left out.** An addition can be seen in the result, but a missing condition can't. A slide deck has to leave out most of what the documents say, and an omission that changes what its reader understands looks the same as one that doesn't matter.
+**We know what was left out and what was made up.** A slide deck has to leave out most of what the documents say, and an omission that changes what its reader understands looks the same as one that doesn't matter. Something made up reads like everything else in the result.
 
 *The human* says when they miss something in the result, even when they aren't sure it was in the documents.
 
-*The LLM* that derives says what it left out on purpose, where it belongs to the main point. It can't report what it lost without noticing, so another LLM goes through the documents point by point and looks for each in the result. Where the result replaces an earlier version, it compares the two as well. It brings only what could change what the reader understands or does. Where two things were merged or a condition was lost because the documents didn't make it plain, we make it plain there first.
+*The LLM* that derives says what it left out on purpose, where it belongs to the main point. It can't report what it lost or made up without noticing, so another LLM compares the result with the documents in both directions: whether each point in the documents is still in the result, and whether everything in the result follows from the documents. Where the result replaces an earlier version, it compares it with that version as well. It brings only what could change what the reader understands or does. Where two things were merged or a condition was lost because the documents didn't make it plain, we make it plain there first.

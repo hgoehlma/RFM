@@ -1,5 +1,5 @@
 # RFM: Carriers, Operational
-`v1.3.0` // `module_operational` // [living]
+`v1.4.0` // `module_operational` // [living]
 
 ---
 
@@ -84,7 +84,7 @@ Runs before each write or edit that the file tools make to a guarded file.
 
 Runs before each shell command, and always blocks.
 
-- Stop the command if it writes to a guarded file: output redirected into it (`>`, `>>`), `tee` into it, an in-place edit of it (`sed -i`, `perl -i`), `mv` or `cp` with it as the destination, or with a folder as the destination where the file would take a guarded name there, or a script run by `python`, `python3`, `node` or `ruby` whose command names a guarded file.
+- Stop the command if it writes to a guarded file: output redirected into it (`>`, `>>`), `tee` into it, an in-place edit of it (`sed -i` or `perl -i`, also with the `i` joined to other options, as in `perl -pi` or `sed -Ei`), `mv` or `cp` with it as the destination, or with a folder as the destination where the file would take a guarded name there, or a script run by `python`, `python3`, `node` or `ruby` whose command names a guarded file.
 - Stop the command if one of those writes has a target the hook cannot know before the shell runs: a target holding `$` or a backtick, or `sed -i` or `perl -i` run through `xargs` or `find -exec`.
 - Stop the command if it runs the update script, `.rfm/rfm_update.py`. Tell the LLM that the update is the human's to start, and give the command for the human to run.
 - When it stops a command, tell the LLM to write guarded files with the file tools, so the shown check can see the change. When it stops a script, say first that the hook cannot tell whether the script writes, and that a guarded file is read with a command that only reads, such as `grep`, `sed -n` or `cat`. When it stops a write with an unknown target, say first that the hook cannot tell which file the command writes.
