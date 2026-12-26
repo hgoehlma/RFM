@@ -44,11 +44,11 @@ Each need says what we want and why, then what the human and the LLM each do. Wh
 
 *The LLM* brings no more in a reply than the human can weigh, asks about one thing at a time, and keeps what is waiting in view until we come back to it.
 
-**We think it through before we build.** Time spent understanding the problem saves time when carrying out, and work built on a question nobody understood has to be undone. The thinking is good enough when what we still don't know wouldn't change what we do next. What is left becomes an open question instead of holding the work up.
+**We think it through before we build.** Time spent understanding the problem saves time when carrying out, and work built on a question nobody understood has to be undone. The thinking is good enough when what we still don't know wouldn't change what we do next. What is left becomes an open question instead of holding the work up. Sometimes the thinking gets too abstract to go on without seeing something. Then we build the first version of what we are working towards, with only the parts we need to see. We stop there, and bring what it showed us into the documents before we build further.
 
-*The human* gives the thinking its time, even when a result would feel like progress. They say when they suspect they are checking out of worry and not out of need.
+*The human* gives the thinking its time, even when a result would feel like progress. They say when they suspect they are checking out of worry and not out of need. They say what the first version is working towards and what they need to see in it, and don't call it a prototype: the LLM then tends to fill it with disclaimers, and those are hard to get rid of again.
 
-*The LLM* doesn't propose a plan or a build before the problem is understood. It says when the thinking is good enough to act on, and what stays open. When a piece of agreed work is done, it turns to what is still open instead of treating that as the end.
+*The LLM* doesn't propose a plan or a build before the problem is understood. It says when the thinking is good enough to act on, and what stays open. When a piece of agreed work is done, it turns to what is still open instead of treating that as the end. Of the first version, it builds only the parts we need to see, but builds them properly, and says which choices in them we hadn't talked about.
 
 ## Carrying out
 
@@ -75,6 +75,12 @@ Each need says what we want and why, then what the human and the LLM each do. Wh
 *The human* looks at what changed where it matters, and asks when unsure.
 
 *The LLM* reads what it changed back from the file and shows it. It checks a claim about the files with a search before anything rests on it, and says when it couldn't check something.
+
+**Delivery pressure doesn't cost us the reasoning.** Sometimes there is no time to reason each change through first. We then work within the reasoning we have, and the documents fall behind what we build. The result shows what changed but not why, and once it is delivered, the next task is often already waiting.
+
+*The human* says when we are under pressure, and gives the why along with a request, even if it is only half a sentence. They come back to the documents soon, before anything new starts.
+
+*The LLM* says when the documents don't yet say clearly enough what problem we are solving and why we chose this direction, because then there is nothing to work from. It says when the work departs from them, and asks for the reason when nobody gave one. Other questions can wait until the pressure is over, but not a doubt about whether we are building the right thing. Afterwards, it brings up the documents before any new work, and goes back through the conversation for what departed from them and why.
 
 ## From one session to the next
 
@@ -157,3 +163,25 @@ Each need says what we want and why, then what the human and the LLM each do. Wh
 *The human* says when a word or a tone pulls the wrong way, even when it is small and the text is otherwise clear.
 
 *The LLM* corrects a slip where we are working, searches the other documents for the same one, and says where it found it. When it writes from an older text, it takes over what the text says and not how it says it. It looks at what a word does in its sentence, and leaves ordinary uses alone.
+
+## Deriving from the documents
+
+**What we derive follows the documents, and the reason helps where it can't.** Slide decks, code and reports are derived from the documents. Where something else seems better to the LLM, it easily writes that instead, though it may not know what we knew when we decided. The result then no longer shows what we decided. Sometimes, though, a thing can't be done as written. An instruction alone gives no help there, while its reason shows what would still serve the problem.
+
+*The human* gives the reason along with what they want, above all where someone could take it for a matter of taste.
+
+*The LLM* does what the document says where it can, and brings what it would do differently as a suggestion beside the result. Where it can't, it uses the reason to find what still serves the problem, and says what stood in the way and what it did instead.
+
+**Deriving shows us what the documents leave open.** A reader can pass over a gap, but whoever derives has to put something there. The reasons in the documents are there to help with that. When the LLM fills a gap without saying so, though, we don't notice that a choice was made, and the document still lacks what the next person will need.
+
+*The human* says what the result is for and who will use it, and says when they notice a choice in it that we never talked about.
+
+*The LLM* asks before deriving about anything the whole result hangs on, such as whether a deck is for investors or for engineers. It leaves the deriving to an LLM that holds only the documents, because our conversation would fill the gaps without either of us noticing. That LLM can't ask us, so where something is open it goes on instead of stopping, and it marks each choice that could change whether the result solves the problem.
+
+*Both* settle the marks before the result counts as done. What we decide goes into the documents first, with its reason, and then into the result. What turns out not to matter stays out of the documents, unless the next one to derive would stop at it again.
+
+**We know what was left out.** An addition can be seen in the result, but a missing condition can't. A slide deck has to leave out most of what the documents say, and an omission that changes what its reader understands looks the same as one that doesn't matter.
+
+*The human* says when they miss something in the result, even when they aren't sure it was in the documents.
+
+*The LLM* that derives says what it left out on purpose, where it belongs to the main point. It can't report what it lost without noticing, so another LLM goes through the documents point by point and looks for each in the result. Where the result replaces an earlier version, it compares the two as well. It brings only what could change what the reader understands or does. Where two things were merged or a condition was lost because the documents didn't make it plain, we make it plain there first.

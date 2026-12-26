@@ -1,5 +1,5 @@
 # Reasoning-First Methodology
-`v1.5.0` // `top_level_reasoning` // [living]
+`v1.6.0` // `top_level_reasoning` // [living]
 
 ---
 
@@ -129,9 +129,9 @@ Reasoning first is the default: every change to the work starts with a change to
 
 Pressure mode needs documents far enough along to work within. Work done without reasoning behind it has nothing to depart from and nothing to return to, so pressure mode does not stand in for reasoning that was never done.
 
-While pressure mode lasts, we keep a short log: where the work departed from the reasoning, what was put off, and which assumptions broke. When the pressure ends, the next step brings the reasoning and the operational details into the documents, working through the log. Without the log, the return becomes a reconstruction of what happened and why, and much of it is guessed.
+While pressure mode lasts, the conversation holds what the documents don't have yet. The human gives the reason along with each request, and the LLM says when the work departs from the reasoning, when something is put off, and when an assumption breaks. Where the work departs from the reasoning and nobody has said why, the LLM asks. A separate log would be one more thing to keep up when there is the least time for it.
 
-This is a belief that has not been tested.
+When the pressure ends, the reasoning and the operational details go into the documents before anything new starts. We come back soon, because the human forgets reasons within weeks. Where the app keeps a record of the conversation, the LLM goes back through it for where the work departed from the documents and why. The record holds only the reasons someone gave, and the app may delete it after some weeks. When a session has to end before the documents are caught up, its handover note says where the work departed from them and why, and names the session, so that its record can be found.
 
 **Why every document is written for a reader who was not there**
 
@@ -211,9 +211,9 @@ When the LLM derives, it works from the documents alone and marks where it had t
 
 A second LLM, started with only the documents, derives in one pass. It cannot fill a gap from the conversation that produced them. It marks each place where it had to interpret or guess, and the human and the LLM in the session settle each mark in the sources. A gap the deriving LLM fills from its own knowledge without noticing carries no mark. Whether one pass finds enough of what the documents leave open, in other domains and for other kinds of derivatives, is not known. Neither is how quickly the documents and what was derived from them drift apart once both change.
 
-**[OQ-LOG] What the pressure-mode log looks like in practice.**
+**[OQ-PRESSURE] Whether the reasons survive delivery pressure.**
 
-It is not known how short the pressure-mode log can be and still carry the return, where it sits, or how the human and the LLM tell a departure worth noting from ordinary work. How the return itself runs once the pressure ends is not known either.
+Coming back to the documents rests on the reasons given while the work was under pressure. Someone used to RFM may give them along with each request. Someone new to it may not think of it, and the LLM, which is pulled to deliver as well, may not ask. Then only coming back soon helps, while the human still remembers. It is not known how often reasons go missing this way, or whether a few lines in the handover note are enough when the pressure lasts over several sessions.
 
 **[OQ-PAIRS] How several pairs share one project.**
 

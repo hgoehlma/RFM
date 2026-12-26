@@ -72,6 +72,10 @@ Tell the LLM what the project is about. Its replies should start by saying wheth
 
 The files alone do not make RFM work. The LLM works as a partner when you treat it as one: give your reasons, argue with it, let it argue with you. The human guide describes your side, so read it around your first session.
 
+**Come back within 30 days.** Your app keeps a record of each conversation on your computer. When something didn't reach the documents, for example before a deadline, the LLM can look up in that record what you decided. It finds your reasons there only if you said them, so say why even when time is short. In the terminal, Claude Code deletes these records after 30 days without telling you. We suggest leaving it at that and coming back sooner, because by then you will have forgotten many of the reasons too. If you know you will be away for longer, paste this:
+
+    Keep my Claude Code conversation records for 90 days, by setting cleanupPeriodDays in my personal settings file, ~/.claude/settings.json. Leave everything else in that file as it is, and show me the change before you make it.
+
 **When RFM changes.** RFM keeps changing. Your project keeps the version you copied in, and nothing tells you when there is a newer one. To update, run this in a terminal in the project's top folder:
 
     python3 .rfm/rfm_update.py
